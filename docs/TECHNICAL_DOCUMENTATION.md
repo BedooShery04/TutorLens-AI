@@ -2,11 +2,13 @@
 
 **Intelligent Evaluation and Generative Improvement of AI Tutor Feedback**
 
-**Document version:** 1.0 | **Date:** 27 December 2026 | **Repository snapshot:** `102cb0b`
+**Document version:** 1.1 | **Date:** 27 December 2026 | **Repository snapshot:** `102cb0b`
 
 **Release status:** Integrated research workspace; baseline verified offline, neural end-to-end release pending.
 
-[GitHub repository](https://github.com/BedooShery04/TutorLens-AI) · [Project README](../README.md)
+[GitHub repository](https://github.com/BedooShery04/TutorLens-AI) · [Project README](../README.md) · [Download PDF](TutorLens_AI_Technical_Documentation.pdf)
+
+**Revision 1.1:** Enhanced navigation, visual architecture and interpretation of evidence. The underlying code snapshot and experimental results are unchanged.
 
 ## 01 | Executive summary and scope
 

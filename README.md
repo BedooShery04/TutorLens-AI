@@ -13,11 +13,25 @@ A research-driven NLP system for assessing and improving feedback from AI mathem
 ![PyTorch](https://img.shields.io/badge/ML-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Research%20%26%20Development-64748B)
 
-[Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Contributing](#team-workflow)
+[Documentation](#documentation) · [Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Contributing](#team-workflow)
+
+
+[![Download Technical Documentation (PDF)](https://img.shields.io/badge/Download%20Technical%20Documentation-PDF%20%C2%B7%20v1.1-087F75?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)
 
 </div>
 
 ---
+
+## Documentation
+
+| Resource | Description |
+| :--- | :--- |
+| **[Technical Documentation — PDF](docs/TutorLens_AI_Technical_Documentation.pdf)** | Version 1.1 · 16 pages · illustrated architecture, data, models, experiments, evaluation, deployment and team handoff. **[Download PDF](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)** |
+| [Technical Documentation — Markdown](docs/TECHNICAL_DOCUMENTATION.md) | Source documentation, readable directly on GitHub. |
+| [Integration Report](docs/INTEGRATION_REPORT.md) | Integration work and completed verification checks. |
+| [Missing Artifacts Checklist](docs/MISSING_ARTIFACTS.md) | Pending model exports, validation and release requirements. |
+
+> The documentation distinguishes verified results from supplied historical experiments and work still pending. The repository is private; sign in with authorized access to view or download its files.
 
 ## Overview
 
@@ -315,6 +329,6 @@ This project is inspired by the following 2025 publications. Its robustness and 
 
 **TutorLens AI** · Research project · NLP for educational feedback
 
-[Technical documentation](docs/TECHNICAL_DOCUMENTATION.md) · [Integration report](docs/INTEGRATION_REPORT.md) · [Artifact checklist](docs/MISSING_ARTIFACTS.md) · [Data audit](data/processed/data_audit.md)
+[Download documentation (PDF)](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf) · [Technical documentation (Markdown)](docs/TECHNICAL_DOCUMENTATION.md) · [Integration report](docs/INTEGRATION_REPORT.md) · [Artifact checklist](docs/MISSING_ARTIFACTS.md) · [Data audit](data/processed/data_audit.md)
 
 </div>

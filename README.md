@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/tutorlens-logo.png" alt="TutorLens AI — book, feedback lens and checkmark" width="180">
+
 # TutorLens AI
 
 ### Evaluate the feedback. Improve the teaching.
@@ -11,7 +13,7 @@ A research-driven NLP system for assessing and improving feedback from AI mathem
 ![PyTorch](https://img.shields.io/badge/ML-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Research%20%26%20Development-64748B)
 
-[Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Contributing](#team-workflow)
+[Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Contributing](#team-workflow)
 
 </div>
 
@@ -233,6 +235,7 @@ Training notebooks retain their Colab/Kaggle input conventions. Use training/val
 TutorLens-AI/
 ├── app.py                   # Streamlit entry point
 ├── theme.css                # Shared application styling
+├── assets/                  # Project brand assets
 ├── data/processed/          # Training, validation and label metadata
 ├── src/
 │   ├── preprocessing/       # Data preparation
@@ -253,6 +256,27 @@ TutorLens-AI/
 ├── requirements/            # Framework-specific environments
 └── docs/                    # Integration, provenance and missing artifacts
 ```
+
+## Team Contributors
+
+An eight-member research and development team, organized by responsibility.
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><a href="https://github.com/MahmudTala3t"><img src="https://github.com/MahmudTala3t.png?size=160" width="88" height="88" alt="MahmudTala3t's GitHub avatar"><br><b>@MahmudTala3t</b></a><br><sub>Member 01 · Data Preparation</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/BedooShery04"><img src="https://github.com/BedooShery04.png?size=160" width="88" height="88" alt="BedooShery04's GitHub avatar"><br><b>@BedooShery04</b></a><br><sub>Member 02 · Classical NLP</sub></td>
+    <td align="center" width="25%"><br><b>Member 03</b><br><sub>Single-task Learning</sub><br><sub>GitHub profile pending</sub><br><br></td>
+    <td align="center" width="25%"><a href="https://github.com/HodaMahmoud111"><img src="https://github.com/HodaMahmoud111.png?size=160" width="88" height="88" alt="HodaMahmoud111's GitHub avatar"><br><b>@HodaMahmoud111</b></a><br><sub>Member 04 · Multi-task Learning</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="25%"><a href="https://github.com/SaidAyad73"><img src="https://github.com/SaidAyad73.png?size=160" width="88" height="88" alt="SaidAyad73's GitHub avatar"><br><b>@SaidAyad73</b></a><br><sub>Member 05 · Robustness Research</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/nadabassemn666"><img src="https://github.com/nadabassemn666.png?size=160" width="88" height="88" alt="nadabassemn666's GitHub avatar"><br><b>@nadabassemn666</b></a><br><sub>Member 06 · Generative AI</sub></td>
+    <td align="center" width="25%"><br><b>Member 07</b><br><sub>Independent Evaluation</sub><br><sub>GitHub profile pending</sub><br><br></td>
+    <td align="center" width="25%"><a href="https://github.com/engaiabdallh"><img src="https://github.com/engaiabdallh.png?size=160" width="88" height="88" alt="engaiabdallh's GitHub avatar"><br><b>@engaiabdallh</b></a><br><sub>Member 08 · System Integration</sub></td>
+  </tr>
+</table>
+
+The two pending profiles will be linked when their GitHub usernames are available.
 
 ## Team Workflow
 

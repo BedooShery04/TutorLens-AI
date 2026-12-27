@@ -13,7 +13,7 @@ A research-driven NLP system for assessing and improving feedback from AI mathem
 ![PyTorch](https://img.shields.io/badge/ML-PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Research%20%26%20Development-64748B)
 
-[Documentation](#documentation) · [Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Contributing](#team-workflow)
+[Documentation](#documentation) · [Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Data privacy](#data-privacy)
 
 
 [![Download Technical Documentation (PDF)](https://img.shields.io/badge/Download%20Technical%20Documentation-PDF%20%C2%B7%20v1.1-087F75?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)
@@ -273,45 +273,26 @@ TutorLens-AI/
 
 ## Team Contributors
 
-An eight-member research and development team, organized by responsibility.
+Our research and development team, organized by responsibility.
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/MahmudTala3t"><img src="https://github.com/MahmudTala3t.png?size=160" width="88" height="88" alt="MahmudTala3t's GitHub avatar"><br><b>@MahmudTala3t</b></a><br><sub>Member 01 · Data Preparation</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/BedooShery04"><img src="https://github.com/BedooShery04.png?size=160" width="88" height="88" alt="BedooShery04's GitHub avatar"><br><b>@BedooShery04</b></a><br><sub>Member 02 · Classical NLP</sub></td>
-    <td align="center" width="25%"><br><b>Member 03</b><br><sub>Single-task Learning</sub><br><sub>GitHub profile pending</sub><br><br></td>
-    <td align="center" width="25%"><a href="https://github.com/HodaMahmoud111"><img src="https://github.com/HodaMahmoud111.png?size=160" width="88" height="88" alt="HodaMahmoud111's GitHub avatar"><br><b>@HodaMahmoud111</b></a><br><sub>Member 04 · Multi-task Learning</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/MahmudTala3t"><img src="https://github.com/MahmudTala3t.png?size=160" width="88" height="88" alt="MahmudTala3t's GitHub avatar"><br><b>@MahmudTala3t</b></a><br><sub>Data Preparation</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/BedooShery04"><img src="https://github.com/BedooShery04.png?size=160" width="88" height="88" alt="BedooShery04's GitHub avatar"><br><b>@BedooShery04</b></a><br><sub>Classical NLP</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/M-Daib"><img src="https://github.com/M-Daib.png?size=160" width="88" height="88" alt="M-Daib’s GitHub avatar"><br><b>@M-Daib</b></a><br><sub>Single-task Learning</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/HodaMahmoud111"><img src="https://github.com/HodaMahmoud111.png?size=160" width="88" height="88" alt="HodaMahmoud111's GitHub avatar"><br><b>@HodaMahmoud111</b></a><br><sub>Multi-task Learning</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><a href="https://github.com/SaidAyad73"><img src="https://github.com/SaidAyad73.png?size=160" width="88" height="88" alt="SaidAyad73's GitHub avatar"><br><b>@SaidAyad73</b></a><br><sub>Member 05 · Robustness Research</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/nadabassemn666"><img src="https://github.com/nadabassemn666.png?size=160" width="88" height="88" alt="nadabassemn666's GitHub avatar"><br><b>@nadabassemn666</b></a><br><sub>Member 06 · Generative AI</sub></td>
-    <td align="center" width="25%"><br><b>Member 07</b><br><sub>Independent Evaluation</sub><br><sub>GitHub profile pending</sub><br><br></td>
-    <td align="center" width="25%"><a href="https://github.com/engaiabdallh"><img src="https://github.com/engaiabdallh.png?size=160" width="88" height="88" alt="engaiabdallh's GitHub avatar"><br><b>@engaiabdallh</b></a><br><sub>Member 08 · System Integration</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/SaidAyad73"><img src="https://github.com/SaidAyad73.png?size=160" width="88" height="88" alt="SaidAyad73's GitHub avatar"><br><b>@SaidAyad73</b></a><br><sub>Robustness Research</sub></td>
+    <td align="center" width="25%"><a href="https://github.com/nadabassemn666"><img src="https://github.com/nadabassemn666.png?size=160" width="88" height="88" alt="nadabassemn666's GitHub avatar"><br><b>@nadabassemn666</b></a><br><sub>Generative AI</sub></td>
+    <td align="center" width="25%"><br><b>Profile Pending</b><br><sub>Independent Evaluation</sub><br><sub>GitHub username pending</sub><br><br></td>
+    <td align="center" width="25%"><a href="https://github.com/engaiabdallh"><img src="https://github.com/engaiabdallh.png?size=160" width="88" height="88" alt="engaiabdallh's GitHub avatar"><br><b>@engaiabdallh</b></a><br><sub>System Integration</sub></td>
   </tr>
 </table>
 
-The two pending profiles will be linked when their GitHub usernames are available.
+The independent evaluation contributor’s GitHub profile will be linked when available.
 
-## Team Workflow
-
-| Member | Responsibility | Branch |
-| :--- | :--- | :--- |
-| 01 | Data preparation | [feature/member-01-data](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-01-data) |
-| 02 | Classical NLP | [feature/member-02-baseline](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-02-baseline) |
-| 03 | Single-task learning | [feature/member-03-single-task](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-03-single-task) |
-| 04 | Multi-task learning | [feature/member-04-multi-task](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-04-multi-task) |
-| 05 | Robustness research | [feature/member-05-robustness](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-05-robustness) |
-| 06 | Generative improvement | [feature/member-06-generation](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-06-generation) |
-| 07 | Independent evaluation | [feature/member-07-evaluation](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-07-evaluation) |
-| 08 | System integration | [feature/member-08-integration](https://github.com/BedooShery04/TutorLens-AI/tree/feature/member-08-integration) |
-
-```mermaid
-flowchart LR
-    F["Member feature branches"] -->|Pull request| D["develop"]
-    D -->|Integration review and tests| M["main"]
-```
-
-Each member works in their assigned branch, opens a pull request into `develop`, and includes test evidence and artifact changes in the review. Changes reach `main` after integration review. This is the intended team workflow, not an enforced branch-protection rule.
+## Data Privacy
 
 **Data policy:** do not commit credentials, the closed-test records, held-out robustness pairs, blind review sheets/keys or per-sample private test predictions. Those materials are distributed separately to authorized evaluators. Keep large neural weights outside Git and reference their exact versions.
 

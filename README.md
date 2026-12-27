@@ -16,7 +16,7 @@ A research-driven NLP system for assessing and improving feedback from AI mathem
 [Documentation](#documentation) · [Overview](#overview) · [Architecture](#system-architecture) · [Experiments](#research-experiments) · [Results](#verified-results) · [Quick start](#quick-start) · [Team](#team-contributors) · [Data privacy](#data-privacy)
 
 
-[![Download Technical Documentation (PDF)](https://img.shields.io/badge/Download%20Technical%20Documentation-PDF%20%C2%B7%20v1.1-087F75?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)
+[![Download Technical Documentation (PDF)](https://img.shields.io/badge/Download%20Technical%20Documentation-PDF%20%C2%B7%20v1.2-087F75?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)
 
 </div>
 
@@ -26,7 +26,7 @@ A research-driven NLP system for assessing and improving feedback from AI mathem
 
 | Resource | Description |
 | :--- | :--- |
-| **[Technical Documentation — PDF](docs/TutorLens_AI_Technical_Documentation.pdf)** | Version 1.1 · 16 pages · illustrated architecture, data, models, experiments, evaluation, deployment and team handoff. **[Download PDF](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)** |
+| **[Technical Documentation — PDF](docs/TutorLens_AI_Technical_Documentation.pdf)** | Version 1.2 · 14 pages · illustrated architecture, data, models, experiments, evaluation, deployment and team handoff. **[Download PDF](https://github.com/BedooShery04/TutorLens-AI/raw/refs/heads/main/docs/TutorLens_AI_Technical_Documentation.pdf)** |
 | [Technical Documentation — Markdown](docs/TECHNICAL_DOCUMENTATION.md) | Source documentation, readable directly on GitHub. |
 | [Integration Report](docs/INTEGRATION_REPORT.md) | Integration work and completed verification checks. |
 | [Missing Artifacts Checklist](docs/MISSING_ARTIFACTS.md) | Pending model exports, validation and release requirements. |
@@ -285,12 +285,10 @@ Our research and development team, organized by responsibility.
   <tr>
     <td align="center" width="25%"><a href="https://github.com/SaidAyad73"><img src="https://github.com/SaidAyad73.png?size=160" width="88" height="88" alt="SaidAyad73's GitHub avatar"><br><b>@SaidAyad73</b></a><br><sub>Robustness Research</sub></td>
     <td align="center" width="25%"><a href="https://github.com/nadabassemn666"><img src="https://github.com/nadabassemn666.png?size=160" width="88" height="88" alt="nadabassemn666's GitHub avatar"><br><b>@nadabassemn666</b></a><br><sub>Generative AI</sub></td>
-    <td align="center" width="25%"><br><b>Profile Pending</b><br><sub>Independent Evaluation</sub><br><sub>GitHub username pending</sub><br><br></td>
+    <td align="center" width="25%"><a href="https://github.com/ahmedhelmy321"><img src="https://github.com/ahmedhelmy321.png?size=160" width="88" height="88" alt="ahmedhelmy321’s GitHub avatar"><br><b>@ahmedhelmy321</b></a><br><sub>Independent Evaluation</sub></td>
     <td align="center" width="25%"><a href="https://github.com/engaiabdallh"><img src="https://github.com/engaiabdallh.png?size=160" width="88" height="88" alt="engaiabdallh's GitHub avatar"><br><b>@engaiabdallh</b></a><br><sub>System Integration</sub></td>
   </tr>
 </table>
-
-The independent evaluation contributor’s GitHub profile will be linked when available.
 
 ## Data Privacy
 

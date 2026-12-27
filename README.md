@@ -315,6 +315,6 @@ This project is inspired by the following 2025 publications. Its robustness and 
 
 **TutorLens AI** · Research project · NLP for educational feedback
 
-[Integration report](docs/INTEGRATION_REPORT.md) · [Artifact checklist](docs/MISSING_ARTIFACTS.md) · [Data audit](data/processed/data_audit.md)
+[Technical documentation](docs/TECHNICAL_DOCUMENTATION.md) · [Integration report](docs/INTEGRATION_REPORT.md) · [Artifact checklist](docs/MISSING_ARTIFACTS.md) · [Data audit](data/processed/data_audit.md)
 
 </div>

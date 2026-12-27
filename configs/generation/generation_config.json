@@ -1,0 +1,23 @@
+{
+  "model_name": "Qwen/Qwen2.5-3B-Instruct",
+  "model_revision": null,
+  "seed": 42,
+  "dtype": "float16",
+  "max_new_tokens": 128,
+  "do_sample": true,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "num_candidates": 3,
+  "dev_subset_size": 60,
+  "allowed_splits": [
+    "train",
+    "val"
+  ],
+  "fewshot_k": 2,
+  "retry_on_reject": false,
+  "min_per_weak_gain": 0.0,
+  "improvements_note": "retry_on_reject (adaptive second G2 round) and min_per_weak_gain (stricter per-dimension rule) are OFF by default so the v4 numbers stay reproducible; see results/PROPOSALS_FOR_MEMBER6.md.",
+  "baseline_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "model_choice_note": "1.5B ignored length/no-calculation rules and invented math on val examples; 3B followed them (see step3 summaries).",
+  "model_revision_note": "Not pinned in this file (no network at packaging time). The resolved Hugging Face commit hash is recorded in every candidate_logs.jsonl record as `model_revision` at generation time; copy it here to pin."
+}

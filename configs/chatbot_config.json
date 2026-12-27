@@ -1,0 +1,75 @@
+{
+  "llm": {
+    "provider": "huggingface",
+    "openai_compatible": {
+      "base_url": "http://127.0.0.1:8317/v1",
+      "model": "",
+      "api_key_env": "OPENAI_API_KEY",
+      "timeout_seconds": 60
+    },
+    "huggingface": {
+      "checkpoint_path": "Qwen/Qwen2.5-3B-Instruct",
+      "tokenizer_path": "",
+      "architecture": {
+        "vocab_size": 32000,
+        "hidden_size": 512,
+        "intermediate_size": 1376,
+        "num_hidden_layers": 6,
+        "num_attention_heads": 8,
+        "num_key_value_heads": 4,
+        "max_position_embeddings": 2048
+      }
+    },
+    "generation": {
+      "max_new_tokens": 256,
+      "temperature": 0.7,
+      "top_p": 0.9,
+      "do_sample": true
+    }
+  },
+  "roberta": {
+    "checkpoint_path": "checkpoints/run_C",
+    "tokenizer_path": "checkpoints/run_C/tokenizer",
+    "architecture": {
+      "vocab_size": 50265,
+      "hidden_size": 768,
+      "num_hidden_layers": 12,
+      "num_attention_heads": 12,
+      "intermediate_size": 3072,
+      "max_position_embeddings": 514,
+      "type_vocab_size": 1,
+      "pad_token_id": 1,
+      "bos_token_id": 0,
+      "eos_token_id": 2,
+      "layer_norm_eps": 1e-05
+    },
+    "max_length": 384,
+    "dropout": 0.10119943659116346
+  },
+  "device": {
+    "mode": "auto",
+    "max_gpu_memory_gb": 0.0,
+    "max_cpu_memory_gb": 8.0,
+    "offload_dir": ".offload_cache",
+    "dtype": "auto"
+  },
+  "evaluation_gate": {
+    "enabled": true,
+    "min_mean_expected_score": 1.2,
+    "min_dimension_expected_score": 0.8,
+    "max_retries": 3,
+    "retry_prompt_template": "Your previous tutor reply scored too low on pedagogical quality (mean {mean_score:.2f} / 2.00; weak dimensions: {weak_dimensions}). Do not reveal the final answer. Write a new, improved tutor reply that clearly identifies any mistake, points to where it happened, gives a helpful guiding hint, and states a clear next step for the student."
+  },
+  "tasks": [
+    "identification",
+    "location",
+    "guidance",
+    "actionability"
+  ],
+  "labels": [
+    "No",
+    "To some extent",
+    "Yes"
+  ],
+  "system_prompt": "You are a helpful math tutor. Guide the student step by step without revealing the final answer outright."
+}

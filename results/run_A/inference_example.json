@@ -1,0 +1,51 @@
+{
+  "history": "Tutor: Solve 3(x + 2) = 15.\nStudent: 3x + 2 = 15.",
+  "reply": "Distribute the 3 to both terms. What is 3 times 2?",
+  "output": {
+    "ratings": {
+      "identification": {
+        "class_id": 2,
+        "label": "Yes",
+        "confidence": 0.45108056366315585,
+        "probabilities": [
+          0.15208479822739865,
+          0.3968346381094455,
+          0.45108056366315585
+        ]
+      },
+      "location": {
+        "class_id": 2,
+        "label": "Yes",
+        "confidence": 0.4774518851940049,
+        "probabilities": [
+          0.35230647525163405,
+          0.170241639554361,
+          0.4774518851940049
+        ]
+      },
+      "guidance": {
+        "class_id": 2,
+        "label": "Yes",
+        "confidence": 0.37780486237153627,
+        "probabilities": [
+          0.3279041414709966,
+          0.2942909961574671,
+          0.37780486237153627
+        ]
+      },
+      "actionability": {
+        "class_id": 2,
+        "label": "Yes",
+        "confidence": 0.9624602096772832,
+        "probabilities": [
+          0.022330498535714005,
+          0.015209291787002782,
+          0.9624602096772832
+        ]
+      }
+    },
+    "model_version": "TutorLens-member2-runA-1.0",
+    "calibrated": false,
+    "truncated": false
+  }
+}

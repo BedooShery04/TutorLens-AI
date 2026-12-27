@@ -1,0 +1,8 @@
+# Use a separate Python 3.11 environment; do not install alongside the Run A pins.
+tensorflow==2.20.*
+tf-keras==2.20.*
+transformers==4.55.4
+sentencepiece
+numpy>=1.26,<2.3
+pandas>=2.2,<3
+scikit-learn>=1.5,<1.9

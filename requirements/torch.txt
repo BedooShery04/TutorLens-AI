@@ -1,0 +1,6 @@
+-r baseline.txt
+torch>=2.3,<3
+transformers==4.48.3
+safetensors>=0.4
+accelerate>=1.2
+sentencepiece

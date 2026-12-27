@@ -1,0 +1,14 @@
+{
+  "order": [
+    "identification",
+    "location",
+    "guidance",
+    "actionability"
+  ],
+  "classes": {
+    "0": "No",
+    "1": "To some extent",
+    "2": "Yes"
+  },
+  "missing": null
+}

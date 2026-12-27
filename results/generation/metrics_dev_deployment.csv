@@ -1,0 +1,5 @@
+method,replies,valid_rate,avg_words,mean_gain_on_weak_dims,E_identification,E_location,E_guidance,E_actionability
+G0,46,1.0,23.7,0.0,1.303,0.978,0.993,0.532
+G1,137,0.818,25.5,2.238,1.64,1.263,1.31,1.342
+G2,138,0.746,30.6,3.251,1.744,1.377,1.473,1.764
+G3,35,1.0,30.2,4.16,1.97,1.795,1.758,1.978

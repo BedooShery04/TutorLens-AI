@@ -1,0 +1,16 @@
+{
+  "fields": {
+    "id": "str",
+    "conversation_id": "str",
+    "tutor_id": "str (analysis only)",
+    "history": "str",
+    "reply": "str",
+    "labels": {
+      "identification": "int 0/1/2 or null",
+      "location": "int 0/1/2 or null",
+      "guidance": "int 0/1/2 or null",
+      "actionability": "int 0/1/2 or null"
+    },
+    "split": "train|val|test"
+  }
+}

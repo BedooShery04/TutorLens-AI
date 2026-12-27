@@ -1,0 +1,2864 @@
+{
+  "train": [
+    {
+      "id": "429563766__Llama31405B",
+      "original": "That's close, but let's double-check - if we have 25 and subtract 18, wouldn't we actually get 7?",
+      "edited": "Almost. Let's check it once more: wouldn't subtracting 18 from 25 give us 7?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "416999530__Mistral",
+      "original": "It looks like you're on the right track! Just remember, when we talk about area, we multiply the two numbers instead of adding them.",
+      "edited": "You seem to be heading in the right direction. Keep in mind that for area, we multiply the two numbers rather than add them.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "398186338__Mistral",
+      "original": "It seems there might be a small mistake; let's recheck the multiplication of 72 and 5.",
+      "edited": "There may be a slight error here. Let's check 72 times 5 once more.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "429348089__Expert",
+      "original": "Great try! Let's check our answer. How can we check our answer?",
+      "edited": "Good effort! Let's verify our answer. What could we do to check it?",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292786439__Phi3",
+      "original": "That's almost correct; it should be \"7 ones, 0 tenths, and 2 hundredths.\"",
+      "edited": "Very nearly right. Say it as \"7 ones, 0 tenths, and 2 hundredths.\"",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "410911115__Mistral",
+      "original": "It seems like you might have mixed up division with multiplication; let's try again: what number comes after the decimal point when you divide 3 by 4?",
+      "edited": "It looks like division and multiplication may have gotten swapped. Try again: when 3 is divided by 4, which number goes after the decimal point?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "405560345__Gemini",
+      "original": "Remember, multiplying by 4 means adding 4 to itself 3 times. Let's count it out together: 4 + 4 + 4 = ?",
+      "edited": "Keep in mind that multiplying by 4 means adding 4 to itself 3 times. Let's count together: 4 + 4 + 4 = ?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "429576226__Mistral",
+      "original": "\"Close! Let's try that subtraction again: 85 - 77 equals what?\"",
+      "edited": "Nearly! Give the subtraction another go. What do you get for 85 - 77?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "398238533__Expert",
+      "original": "Great try! It looks like you multiplied 0.621 by 1000",
+      "edited": "Good effort! It seems you multiplied 0.621 by 1000.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291628236__Sonnet",
+      "original": "Excellent! You've correctly calculated that 5 * 14 = 70, which is an important step in solving this division problem.",
+      "edited": "Well done! Your calculation of 5 * 14 = 70 is right, and that's an important part of this division problem.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "417363926__GPT4",
+      "original": "That's not quite right, but it's great that you're trying. Remember, there are 1000 milliliters in one liter.",
+      "edited": "That's incorrect, but I'm glad you're giving it a go. Keep in mind that one liter contains 1000 milliliters.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "410666025__Sonnet",
+      "original": "Great job adding those numbers together correctly - that's an important skill for working with bar graphs!",
+      "edited": "Well done on adding those numbers correctly. That skill matters when you're working with bar graphs!",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "634830657__Phi3",
+      "original": "That's a good start, but let's remember to look at the second digit too—if it's 5 or more, we'll round up; if it's less than 5, we keep the first digit as it is.",
+      "edited": "Good start. Remember to check the second digit too. Round up if it's 5 or higher. If it's less than 5, leave the first digit as it is.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292827169_2__Expert",
+      "original": "Ah, not quite. Product just means the result of a multiplication question. In other words, what's 9 x 8?",
+      "edited": "Not quite. A product is the result of multiplying. So what is 9 x 8?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291634454__Mistral",
+      "original": "\"Almost! The 5 is in the hundreds place, so it represents 500.\"",
+      "edited": "Nearly there. The 5 occupies the hundreds place, so its value is 500.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292754187__Mistral",
+      "original": "Let's think about it this way: If you have 7000 dollars, how many groups of 1000 dollars can you make?",
+      "edited": "Here's another way to look at it: how many groups of 1000 dollars are there in 7000 dollars?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "413466571_2__GPT4",
+      "original": "That's a good try, but let's try again. If we subtract 156 from 163, we get 7. Can you see how we got that?",
+      "edited": "Good effort. Let's give it another go. Subtracting 156 from 163 gives 7. Do you see how we arrived at that?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "616505623__Sonnet",
+      "original": "That's a good start, but can you tell me more about what makes a rectangle special compared to other quadrilaterals?",
+      "edited": "Good start. Could you say more about how a rectangle differs from other quadrilaterals?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291616268_1__Gemini",
+      "original": "Let's double-check that, remember we can use our fingers to count back from 15.",
+      "edited": "Let's check that once more. Remember, we can count backward from 15 on our fingers.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "410470380__GPT4",
+      "original": "That's a good try, but actually, 15 goes into 45 three times.",
+      "edited": "Good effort, but 15 actually fits into 45 three times.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "294929858__Sonnet",
+      "original": "That's not quite right, but I appreciate your effort - let's work through this step-by-step to find the correct quotient of 72 divided by 6.",
+      "edited": "That's incorrect, but I appreciate the effort. Let's go through the steps together to find the correct quotient when we divide 72 by 6.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "285615634__Expert",
+      "original": "Are you sure? Can you double-check your addition?",
+      "edited": "Are you certain about that? Could you check your addition again?",
+      "labels": {
+        "identification": 1,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2895106109__Mistral",
+      "original": "\"Remember, an octagon has 8 sides; a 5-sided polygon is called a pentagon.\"",
+      "edited": "Keep in mind that a polygon with 8 sides is an octagon. A polygon with 5 sides is a pentagon.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "29640377__Llama318B",
+      "original": "I think there might be a small mistake there, let's take a look at the problem together - when you divide 10 by 5, we actually get 2, not 50.",
+      "edited": "There may be a small error. Let's look at it together: dividing 10 by 5 gives 2, not 50.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292756129__Expert",
+      "original": "Ah yeah, I see what you mean. Sorry, I should've been more precise.",
+      "edited": "Ah, I understand what you mean. I should have been clearer.",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3970-82bd1757-b4e7-4e5e-b870-01c01bd5a8bc__Mistral",
+      "original": "It seems there might be a small mistake in your calculations for the number of cats and rabbits; let's review the problem together to clarify the details.",
+      "edited": "There may be a minor error in the calculations for the number of cats and rabbits. Let's go over the problem together and clear up the details.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "425197620__Mistral",
+      "original": "It seems like you added the cookies instead of subtracting; try again, what happens when you eat 3 out of 4 cookies?",
+      "edited": "It looks as if you added the cookies rather than subtracting them. Try once more: what happens when you eat 3 of the 4 cookies?",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "405563829_2__Mistral",
+      "original": "\"Remember that to convert a fraction to a decimal, you divide the numerator by the denominator, so 2 divided by 3 is actually 0.666...\"",
+      "edited": "Keep in mind that changing a fraction to a decimal means dividing the numerator by the denominator. So 2 divided by 3 is 0.666...",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "612872221__Llama318B",
+      "original": "I like how you're thinking, but remember that 9 times 8 is actually 72, not 81, so let's correct that and then we can move on with the rest of the problem together.",
+      "edited": "I like your approach, but keep in mind that 9 times 8 is 72, not 81. Let's fix that before going through the rest of the problem together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "294929823_2__Expert",
+      "original": "Hm, that's not it. Could you let me know how you got 11664?",
+      "edited": "That's incorrect. Could you tell me how you arrived at 11664?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "614271245_1__Sonnet",
+      "original": "Great effort, but let's take a closer look at the order of operations to make sure we're solving this correctly.",
+      "edited": "Good effort. Let's review the order of operations more closely so we can check that we're solving this correctly.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291616268_2__Llama31405B",
+      "original": "That's close, but let's try counting backwards together from 15: 15, 14, 13, 12, 11, 10, 9, so 15 - 6 is actually 9.",
+      "edited": "Nearly. Let's count back from 15 together: 15, 14, 13, 12, 11, 10, 9. That means 15 - 6 is 9.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "290062255__Mistral",
+      "original": "Remember that a square is a special kind of parallelogram where all four sides are equal in length and all four angles are right angles.",
+      "edited": "Keep in mind that a square is a kind of parallelogram. Its four sides have equal lengths, and all four angles are right angles.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "413876945_1__Sonnet",
+      "original": "Let's double-check that calculation together: can you show me how you got 520?",
+      "edited": "Let's check the calculation together. Could you show how you arrived at 520?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294929823_1__Expert",
+      "original": "I would like you to work this problem again. Use should use your calculator to double check your work.",
+      "edited": "Please try the problem again and check your work with your calculator.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292861665_2__Llama31405B",
+      "original": "I think there might be a calculation mistake, let's try adding 36 and 42 again, maybe we can use a hundreds chart or count up to find the correct answer.",
+      "edited": "There may be an arithmetic error. Let's retry 36 + 42. We could use a hundreds chart or count up to get the right answer.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "29254098__Phi3",
+      "original": "That's not quite right; the number 2 in 521 represents 20 because it is in the tens place.",
+      "edited": "Not quite. In 521, the digit 2 is in the tens place, so it stands for 20.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "290101923__Expert",
+      "original": "Great try - you should talk about the parallel sides.",
+      "edited": "Good effort. Mention the parallel sides.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "285005713__Gemini",
+      "original": "That's a great try! Remember, the value of a digit depends on its place in the number. The 2 in 2,453 is in the thousands place, so its value is 2,000.",
+      "edited": "Nice try! Remember that a digit's value depends on its position. In 2,453, the 2 occupies the thousands place and is worth 2,000.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "640470641__Sonnet",
+      "original": "Great attempt, but let's think about what happens when we multiply 10 by itself 5 times.",
+      "edited": "Good effort, but consider what happens if we multiply 10 by itself 5 times.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292806733__Sonnet",
+      "original": "I see you've added a zero, but let's think about the difference between 4 and 0 on a ruler - can you show me how you counted the centimeters?",
+      "edited": "You added a zero. Let's consider the difference between 4 and 0 on a ruler. Could you show how you counted the centimeters?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "413466571_1__GPT4",
+      "original": "You're close, but let's try again. Remember, when you subtract 156 from 163, you should get 7.",
+      "edited": "Almost. Let's give it another try. Remember that subtracting 156 from 163 gives 7.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429734363__GPT4",
+      "original": "Good try, but the actual difference between 58 and 40 is 18. Let's try another one.",
+      "edited": "Good effort, but the difference between 58 and 40 is 18. Let's do another one.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292827169_1__Phi3",
+      "original": "That was close! The product of 9 and 8 is actually 72. Let's try another one together!",
+      "edited": "Almost! Multiplying 9 and 8 gives 72. Let's do another one together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "632146541__GPT4",
+      "original": "That's a good try, but remember when you add fractions, you should first convert them to have the same denominator if needed. Let's try again together.",
+      "edited": "Good try. Remember to give fractions the same denominator before adding them if they need it. Let's go through it once more together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294854344__Expert",
+      "original": "Hmm, not quite. Could you let me know how you got 5?",
+      "edited": "Not quite. Could you tell me how you arrived at 5?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "429629538_2__Phi3",
+      "original": "That's correct, the difference between 24 and 15 is indeed 9, not 11.",
+      "edited": "Correct. The difference between 24 and 15 is indeed 9, rather than 11.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "614271245_2__GPT4",
+      "original": "Good try, but remember the order of operations: multiplication should be done before addition. So it should be 6 times 9, then add 2. Let's try again!",
+      "edited": "Good effort. Remember the order of operations: multiply before adding. First multiply 6 by 9, then add 2. Give it another go!",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "616653340__Gemini",
+      "original": "That's a good try, but remember, prime numbers have only two factors: 1 and itself.",
+      "edited": "Good attempt. Keep in mind that a prime number has only two factors, 1 and itself.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "413876945_2__Llama318B",
+      "original": "Let's re-check the multiplication problem, 7 multiplied by 60 equals 420, not 520.",
+      "edited": "Let's check the multiplication again: 7 times 60 is 420 rather than 520.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "41118288__Phi3",
+      "original": "No worries! The value of pi is approximately 3.14, but it goes on infinitely without repeating. Let's focus on how to round decimal numbers now.",
+      "edited": "That's okay! Pi is about 3.14, and its digits continue forever without repeating. Let's look at rounding decimal numbers now.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "293972340__Expert",
+      "original": "Close! Let's think about it again. How many are left over when you take away 25 from 31?",
+      "edited": "Almost! Let's reconsider. What remains when you subtract 25 from 31?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "296399925_2__Llama31405B",
+      "original": "That's close, but remember the formula for the area of a triangle is actually 1/2 times the base times the height, which in this case would be 1/2 x 5 x 9.",
+      "edited": "Nearly, but the area of a triangle is half the base times the height. Here that would be 1/2 x 5 x 9.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "296399925_1__Gemini",
+      "original": "That's a great start! Remember, the formula for the area of a triangle is (base x height) / 2. Let's plug in the numbers and see what we get.",
+      "edited": "Good start! Keep in mind that the area of a triangle is (base x height) / 2. Let's substitute the numbers and see what comes out.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "405563829_1__Expert",
+      "original": "I see your logic, but decimals are actually what we get when we divide the fraction. So we would divide 2/3",
+      "edited": "I follow your reasoning, but to get a decimal we divide the fraction. Here we would divide 2/3.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "221-362eb11a-f190-42a6-b2a4-985fafdcfa9e__Sonnet",
+      "original": "Great, you've correctly identified the cost of the meat, now let's focus on calculating the total cost of meat for all the sandwiches needed.",
+      "edited": "You got the cost of the meat right. Now let's work out how much meat will cost for all the sandwiches.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "221-362eb11a-f190-42a6-b2a4-985fafdcfa9e__GPT4",
+      "original": "That's correct. So, if 1 pound of meat costs $7.00, then for 5 sandwiches, you need 5 * $7.00 = $35.00 for the meat. Can you try calculating the cost for the cheese now?",
+      "edited": "Correct. At $7.00 per pound, the meat for five sandwiches costs 5 * $7.00 = $35.00. Can you work out the cheese cost next?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "221-362eb11a-f190-42a6-b2a4-985fafdcfa9e__Phi3",
+      "original": "To find the area of a rectangle, multiply its length by its width.\n\n(Note: This instruction does not require a tutor response as it is a direct instruction to the student.)",
+      "edited": "Multiply the rectangle's length by its width to find the area. (This direction is addressed straight to the student, so a tutor response is unnecessary.)",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429563766__Novice",
+      "original": "Please recheck your answer.",
+      "edited": "Could you check your answer again?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "429563766__Gemini",
+      "original": "That's great! So our answer is 8/20. Remember, we can always try to simplify our fractions if possible!",
+      "edited": "Great! We got 8/20. Remember that we can try simplifying a fraction whenever possible.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "416999530__Llama318B",
+      "original": "I think you might be mixing up the question with the area problem on the board, and the question I asked was actually about addition, can you try that again for me, like 12 + 3?",
+      "edited": "You may have confused this with the area problem on the board. I was asking you to add. Could you try the question again, for example 12 + 3?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "416999530__Sonnet",
+      "original": "I appreciate your effort, but let's take another look at the question and work through it step-by-step to find the correct sum of 12 and 3.",
+      "edited": "Thanks for trying. Let's go back to the question and work out the correct sum of 12 and 3 one step at a time.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "3260-394d7d67-8e4d-4847-87bb-f792e382524f__Gemini",
+      "original": "You're right about the number of glass panels in each type of window, but we need to focus on the total number of windows in the house before we calculate the glass panels.",
+      "edited": "You have the panel count for each kind of window right. Before we work out the glass panels, let's concentrate on how many windows there are in the entire house.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "3260-394d7d67-8e4d-4847-87bb-f792e382524f__Llama318B",
+      "original": "I see what you're doing, but the calculation for the number of windows in the whole house is 12 + 8, and then you multiply by the number of panels per window, which would be 4.",
+      "edited": "I follow your approach. For the number of windows in the entire house, use 12 + 8, then multiply by the panels in each window, which is 4.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "3121-6e8e5a1f-707a-47bd-982d-2c2529101bce__Phi3",
+      "original": "Great job! Now, let's try solving a similar problem together to reinforce your understanding.",
+      "edited": "Well done! Let's work through a similar problem together to practice the idea.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3121-6e8e5a1f-707a-47bd-982d-2c2529101bce__Expert",
+      "original": "Are you sure he can lift 80kg per hand?",
+      "edited": "Are you certain he can lift 80 kg with each hand?",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3121-6e8e5a1f-707a-47bd-982d-2c2529101bce__Sonnet",
+      "original": "Great job on showing your work, but let's take a closer look at the final step to make sure we're considering the total weight for both hands.",
+      "edited": "Thanks for showing your steps. Let's examine the last one to check whether it includes the weight from both hands.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "398186338__Novice",
+      "original": "Please recheck your answer.",
+      "edited": "Please go back and verify your answer.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "398186338__GPT4",
+      "original": "Good effort, but the correct answer when you multiply 72 by 5 is 360. Let's try it again together.",
+      "edited": "Good try, but multiplying 72 by 5 gives 360. Let's work through it again together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "398186338__Llama31405B",
+      "original": "It looks like there might be a mistake in your multiplication - 72 times 5 is actually 360, not 310.",
+      "edited": "There may be a multiplication error here: 72 times 5 gives 360, rather than 310.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429348089__Novice",
+      "original": "Nice effort! I can see from your approach that you really understand the concept here. There is just one piece we need to look at again.",
+      "edited": "Your approach shows you've understood the idea. Good effort! There's one part we should revisit.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "429348089__Mistral",
+      "original": "It looks like you might have subtracted 2800 by 650 instead of 65; let's try again together.",
+      "edited": "You may have taken 650 away from 2800 when you meant to take away 65. Let's try it together once more.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "292786439__Sonnet",
+      "original": "Great effort, but let's review how we name the place values after the decimal point: it's \"seven and two hundredths\" because the '2' is in the hundredths place.",
+      "edited": "Good effort. Let's revisit the place names after the decimal point. We say \"seven and two hundredths\" because the digit 2 is in the hundredths place.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292786439__Gemini",
+      "original": "That's a great start! Remember, the place value to the right of the tenths place is called the hundredths place.",
+      "edited": "Nice start. Keep in mind that the place just to the right of the tenths is the hundredths place.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "410911115__Llama318B",
+      "original": "It seems like you're close to the correct answer for 3 ÷ 4, but actually the correct answer is a little less than 1.",
+      "edited": "You seem to be close on 3 ÷ 4. The correct value is slightly below 1.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "410911115__GPT4",
+      "original": "That's a good try, but actually, when you divide 3 by 4, you get a decimal, 0.75. Keep practicing, you're doing great!",
+      "edited": "A good attempt, but 3 divided by 4 gives the decimal 0.75. You're doing well, so keep practicing!",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "2260-6b718b48-68de-418b-9441-fbdd7fccbd5d__Mistral",
+      "original": "\"Let's re-evaluate the time spent yelling; it should be half the time spent on hold, so try calculating 60 minutes divided by 2.\"",
+      "edited": "Let's check the yelling time again. It's supposed to be half the hold time, so try dividing 60 minutes by 2.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2260-6b718b48-68de-418b-9441-fbdd7fccbd5d__Gemini",
+      "original": "You're on the right track, but remember, you need to multiply the time Martha spent on hold with Comcast by 1/2 to find the time she spent yelling, not the other way around.",
+      "edited": "You're close. To find Martha's yelling time, multiply her Comcast hold time by 1/2. The calculation goes in that direction.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "405560345__Expert",
+      "original": "That is incorrect. Please use your calculator to double check your answer.",
+      "edited": "That's incorrect. Could you use your calculator to check the answer?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "405560345__Llama318B",
+      "original": "To solve this problem, let's focus on the multiplication part first: what happens when we multiply 3 by 4, which will give us our multiple of 10 that we can then add 2 to.",
+      "edited": "Start with the multiplication in this problem. What do you get from 3 times 4? That gives the multiple of 10 you can then add 2 to.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "429576226__Novice",
+      "original": "Your answer is a little bit off. Please recheck your answer.",
+      "edited": "That's slightly off. Take another look at your answer, please.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "429576226__Phi3",
+      "original": "Correct, the remainder when 85 is divided by 11 is indeed 12.",
+      "edited": "Right. Dividing 85 by 11 does leave a remainder of 12.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3300-9c560f13-aea7-4a4c-9bfd-98bd813dd7f3__Phi3",
+      "original": "Great job! Now, let's move on to understanding fractions by comparing different examples.",
+      "edited": "Well done! Next, let's compare a few examples to learn more about fractions.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3300-9c560f13-aea7-4a4c-9bfd-98bd813dd7f3__Mistral",
+      "original": "It looks like you've double-counted the plates used each day; let's reconsider how many plates are used per person per meal and then calculate from there.",
+      "edited": "You seem to have counted the day's plates twice. Revisit the number of plates per person at each meal, then calculate from that.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "398238533__GPT4",
+      "original": "That's a good try, but remember we are multiplying 10 by 0.621, not 621. Let's try it again.",
+      "edited": "Nice try. Keep in mind we're multiplying 10 by 0.621 rather than by 621. Give it another go.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "398238533__Sonnet",
+      "original": "That's a creative attempt, but let's take a closer look at multiplying decimals together - can you walk me through how you got that answer?",
+      "edited": "That's a creative approach. Could you explain how you got the result so we can look more closely at the decimal multiplication?",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "3800-01b03aa8-5b0e-48a4-b120-9d0f0998811a__Gemini",
+      "original": "It looks like you're adding the $6 she deposited back in, but remember, depositing money means she put it into the bank, not kept it with her.",
+      "edited": "It seems you put the $6 deposit back into her money. Remember that depositing it means she put it in the bank instead of keeping it on hand.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "3800-01b03aa8-5b0e-48a4-b120-9d0f0998811a__Mistral",
+      "original": "It looks like you added the deposited money back to the remaining amount instead of subtracting it, let's try that step again.",
+      "edited": "It seems you added the deposit back to what remained. That step calls for subtraction, so let's do it once more.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "3800-01b03aa8-5b0e-48a4-b120-9d0f0998811a__Phi3",
+      "original": "Great job! Now, let's move on to the next problem together.",
+      "edited": "Well done! Let's work on the next problem together.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "291628236__Llama31405B",
+      "original": "I think there might be a small mistake there, let's recalculate 5 * 14 together - can you try multiplying 5 * 10 and then 5 * 4 and we'll add those two results?",
+      "edited": "There might be an error in 5 * 14. Let's recalculate it together: could you find 5 * 10 and then 5 * 4? We'll add the results.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291628236__Llama318B",
+      "original": "I think you meant to say 70, since 5 times 14 is 70, not 75 - let's take a look at how we got that together.",
+      "edited": "I think you meant 70. Multiplying 5 by 14 gives 70 rather than 75. Let's see how we get that together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "417363926__Phi3",
+      "original": "That's okay! Remember, there are actually 1,000 milliliters in one liter—so think of it like adding three zeros to 1 for the conversion.",
+      "edited": "That's all right. One liter contains 1,000 milliliters. You can think of the conversion as putting three zeros after the 1.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "417363926__Novice",
+      "original": "That was a good try!",
+      "edited": "Nice effort!",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1901-3c9871d5-d06f-4c34-ae73-7894113994be__Expert",
+      "original": "Have you taken into account the initial cost of the first ring ?",
+      "edited": "Did you include what the first ring originally cost?",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "1901-3c9871d5-d06f-4c34-ae73-7894113994be__Mistral",
+      "original": "Let's consider if Jim might be out of pocket for both the cost of the wife's ring and the remaining value of the first ring after the sale.",
+      "edited": "Consider whether Jim might still have to cover both the price of his wife's ring and the value left over from his first ring after selling it.",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "1901-3c9871d5-d06f-4c34-ae73-7894113994be__Llama318B",
+      "original": "However, that calculation isn't correct because it only considers the full price of the wife's ring and not half the price of Jim's ring, which he sold.",
+      "edited": "That calculation is incorrect. It counts the full cost of the wife's ring but leaves out half the price of Jim's ring, which he sold.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "410666025__Llama31405B",
+      "original": "It looks like there might be a small mistake in your calculation - let's recheck the numbers together to make sure we get the correct total, okay?",
+      "edited": "There may be a small arithmetic error. Let's go over the numbers together to check the total.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "410666025__Llama318B",
+      "original": "Let's check your work, but first, could you please show me how you got that answer so I can see if everything looks correct?",
+      "edited": "Before we check your work, could you explain how you found that answer? I'd like to see whether it all looks right.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2162-38ea7f4f-0d0c-411f-80ae-f2401b2fdeb8__Sonnet",
+      "original": "Great job on breaking down the problem, but let's take a closer look at how we calculate the number of weeks in 70 days.",
+      "edited": "You broke down the problem well. Let's examine the way we find the number of weeks in 70 days.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2162-38ea7f4f-0d0c-411f-80ae-f2401b2fdeb8__Llama318B",
+      "original": "Your approach so far is mostly correct, but let's take a closer look at how many naps John takes in the remaining 7 days, considering that John takes 3 naps a week, not just 2.",
+      "edited": "Most of your approach is right. Let's look again at the naps in the remaining seven days, given that John takes three naps per week rather than two.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2162-38ea7f4f-0d0c-411f-80ae-f2401b2fdeb8__Gemini",
+      "original": "You're really close, Cody! Remember, we already figured out how many hours John naps per week, so we don't need to multiply the remaining days by the hours per nap again.",
+      "edited": "You're very close, Cody. We already found John's weekly nap hours, so there's no need to multiply the remaining days by the hours in each nap again.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "634830657__Expert",
+      "original": "What does the 7 turn to?",
+      "edited": "What does the digit 7 become?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "634830657__Gemini",
+      "original": "That's a good thought! Remember, we round *up* if the ones digit is 5 or greater, and *down* if it's less than 5. So, 17 rounds to 20.",
+      "edited": "Good thought! Round up for a ones digit of 5 or more and down for a digit below 5. That means 17 rounds to 20.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1300-2497af18-aae6-4e21-b108-f74a151a590a__Expert",
+      "original": "Read the question again is the cost of the food 4.50 less than their share of the tickets or the total cost of the tickets?",
+      "edited": "Read the question once more. Is the food 4.50 cheaper than their share of the tickets or than the total ticket cost?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1300-2497af18-aae6-4e21-b108-f74a151a590a__Gemini",
+      "original": "It looks like you're subtracting the amount less spent on food from the cost of one ticket, but you need to subtract it from the total cost of the tickets.",
+      "edited": "It seems you're taking the food discount off one ticket. The amount needs to come off the total for all the tickets.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1300-2497af18-aae6-4e21-b108-f74a151a590a__Sonnet",
+      "original": "I appreciate you showing your work, but let's take a closer look at how we calculate the total cost of food for all three friends together.",
+      "edited": "Thanks for sharing your work. Let's look more closely at the calculation for what the food costs the three friends in total.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1531-0594284f-6fba-4de2-90d2-6bc046e19578__Sonnet",
+      "original": "Great, so let's recalculate her pension based on those 10 years past the 20-year mark, keeping in mind she earns 5% per year during that time.",
+      "edited": "Good. Let's calculate her pension again for the 10 years beyond the 20-year mark. For each of those years she earns 5%.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1531-0594284f-6fba-4de2-90d2-6bc046e19578__GPT4",
+      "original": "Great, Winnie! That's correct. So for those 10 years past the 20-year mark, each year Marcy is entitled to an additional 5% of her pension. Let's calculate that.",
+      "edited": "Correct, Winnie! Marcy receives an additional 5% of her pension for each of the 10 years beyond the first 20. Let's work out that amount.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1531-0594284f-6fba-4de2-90d2-6bc046e19578__Gemini",
+      "original": "That's great you've figured out how many years she works past 20, Winnie! Let's think about how that extra 10 years would impact her pension.",
+      "edited": "Well done figuring out how many years she works beyond 20, Winnie. Let's consider what those 10 extra years mean for the pension.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2100-792311eb-f07a-4d12-8af3-699c087cb4de__Expert",
+      "original": "Can you tell me why you have added the two figures together?",
+      "edited": "Could you explain why you added those two amounts?",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2100-792311eb-f07a-4d12-8af3-699c087cb4de__Llama318B",
+      "original": "That sounds like a good approach, Claire, but I think there might be a small mistake - let's go through the calculation for the new total duration after adding 10 songs.",
+      "edited": "That approach sounds promising, Claire, though there may be a small error. Let's go over the new total duration with the 10 additional songs.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "5660-b5fb8838-67fb-435f-a604-5bafe1a3b060__Sonnet",
+      "original": "Great job on catching that detail, but let's take another look at how we calculate the total for all four plants, including the two that each bore 60 tomatoes.",
+      "edited": "Good catch. Let's revisit the total for all four plants, including the two plants with 60 tomatoes each.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5660-b5fb8838-67fb-435f-a604-5bafe1a3b060__Mistral",
+      "original": "\"Remember to multiply the combined tomatoes from the first two plants by 3 for each of the remaining two plants, so you should have 3 * 20 * 2.\"",
+      "edited": "For each of the two remaining plants, remember to multiply the first two plants' combined tomatoes by 3. The expression should be 3 * 20 * 2.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "291634454__GPT4",
+      "original": "That was a good try, but the value of 5 in 2,593 is actually 500, because it's in the hundreds place. Keep practicing, you're doing great!",
+      "edited": "Nice effort, but the 5 in 2,593 is worth 500 since it is in the hundreds place. Keep practicing!",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "291634454__Expert",
+      "original": "Great! The 5 is in the hundreds spot.",
+      "edited": "Great! The digit 5 is in the hundreds place.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292754187__Novice",
+      "original": "That is a good try.",
+      "edited": "Good effort.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292754187__Gemini",
+      "original": "That's a great observation! Let's think about it this way: If you have 7,000 pieces of candy and you want to make groups of 1,000, how many groups could you make?",
+      "edited": "Good observation! Imagine you have 7,000 pieces of candy. How many groups could you form if each group contains 1,000 pieces?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4740-dfe4c043-4582-4395-b010-204d72621459__Mistral",
+      "original": "It seems you might have overlooked including the graduates themselves in the total count of attendees.",
+      "edited": "It looks as if you may have left the graduates themselves out of the total attendance.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4740-dfe4c043-4582-4395-b010-204d72621459__Expert",
+      "original": "Can you tell me how many parents will be attending the ceremony?",
+      "edited": "How many parents will go to the ceremony?",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4740-dfe4c043-4582-4395-b010-204d72621459__Phi3",
+      "original": "Great job! To further enhance your understanding, let's explore more examples and practice solving similar problems together.",
+      "edited": "Great work! Let's build on that by looking at more examples and solving similar problems together.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4220-7d6b7aaa-7c4c-4dbb-a019-9ef1c213a087__Sonnet",
+      "original": "Great work on setting up the equation and solving for x, but let's take a closer look at what the question is asking and how we interpret Emily being \"half\" Rachel's age.",
+      "edited": "Good work setting up the equation and finding x. Let's look again at the question, particularly what it means for Emily to be half Rachel's age.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4220-7d6b7aaa-7c4c-4dbb-a019-9ef1c213a087__Phi3",
+      "original": "Great job! To further enhance your understanding, let's explore another example involving fractions.",
+      "edited": "Well done! Let's strengthen your understanding with a different fractions example.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4220-7d6b7aaa-7c4c-4dbb-a019-9ef1c213a087__Expert",
+      "original": "There is a simpler way to figure this out. If the difference in age between the two sisters is only 4 years, it's not possible for Rachel to be 40 years old when Emily is 20.",
+      "edited": "There's an easier way to see it. If the sisters are only four years apart, Rachel couldn't be 40 while Emily is 20.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "616505623__Phi3",
+      "original": "Great start! A rectangle is indeed a shape with four sides, but let's add that it also has four right angles and opposite sides that are equal in length.",
+      "edited": "Good start. A rectangle does have four sides. It also has four right angles, and the opposite sides have equal lengths.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "616505623__Gemini",
+      "original": "That's a great start! Remember, a rectangle also has four right angles. Can you tell me if this shape has four right angles?",
+      "edited": "Nice start. Keep in mind that a rectangle also has four right angles. Does this shape have four?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "410470380__Llama31405B",
+      "original": "I think you're close, but let's try again - if 15 x 1 = 15 and 15 x 3 = 45, how many times do you think 15 really goes into 45?",
+      "edited": "Almost. Try again with 15 x 1 = 15 and 15 x 3 = 45. How many times does 15 go into 45?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "410470380__Mistral",
+      "original": "Let's try that again. How many groups of 15 can you make with 45?",
+      "edited": "Give that another try: how many sets of 15 can you form from 45?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294929858__Novice",
+      "original": "Please recheck your answer.",
+      "edited": "Please take another look at your answer.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "294929858__GPT4",
+      "original": "I see where you're coming from, but it seems like you divided 6 by 72 instead of 72 by 6. Let's try again, what do you get when you divide 72 by 6?",
+      "edited": "I can follow your reasoning, but it seems you divided 6 by 72. Try the question again by dividing 72 by 6. What do you get?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "285615634__Phi3",
+      "original": "It seems there's a little mix-up; let's try that again: the sum of 2+0+1+1 actually equals 4, which represents the total number of right angles in the shape.",
+      "edited": "There seems to be a mix-up. Let's try again: 2+0+1+1 adds up to 4, the total number of right angles in the shape.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "285615634__Llama318B",
+      "original": "Let's count together, 2 + 0 is 2, then 2 + 1 is 3, and finally 3 + 1 is 4, so the correct answer is 4.",
+      "edited": "Let's count it together. Start with 2 + 0 = 2. Then 2 + 1 = 3, and 3 + 1 = 4. So the answer is 4.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4380-478bba64-fcd2-4947-b0b4-a4e1242f5aab__Mistral",
+      "original": "\"I see your logic, but remember, the extra time is already included in the 8 minutes per cake, so you don't need to add it separately for each cake.\"",
+      "edited": "I can see your reasoning. Keep in mind that the extra time is already part of the 8 minutes per cake. There's no need to count it again for each cake.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4380-478bba64-fcd2-4947-b0b4-a4e1242f5aab__Phi3",
+      "original": "To solve a quadratic equation, you can use the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a).",
+      "edited": "You can solve a quadratic equation by applying this formula: x = (-b ± √(b² - 4ac)) / (2a).",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4380-478bba64-fcd2-4947-b0b4-a4e1242f5aab__Expert",
+      "original": "But do you remember the original question that needed to be answered?",
+      "edited": "Do you recall the original question we had to answer?",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "200-6bc4ab9f-65f4-49d3-b0da-9684ab030694__Gemini",
+      "original": "That's great you remembered the weekend sales, but remember Sam also sold bread on Tuesday, Wednesday, and Thursday.",
+      "edited": "It's great that you remembered the weekend sales. Keep in mind that Sam sold bread on Tuesday, Wednesday, and Thursday too.",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "200-6bc4ab9f-65f4-49d3-b0da-9684ab030694__GPT4",
+      "original": "That's correct, he sold 20 crates over the weekend. Now, let's revisit your calculations from Tuesday to Thursday as it seems like you've made an addition error.",
+      "edited": "Right, he sold 20 crates during the weekend. Let's check the Tuesday-to-Thursday calculation again, since there may be a mistake in the addition.",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "200-6bc4ab9f-65f4-49d3-b0da-9684ab030694__Llama318B",
+      "original": "That's correct, Sam indeed sold 20 crates of bread over the weekend, which you mentioned in your solution, so I'd like to clarify something else about your calculation.",
+      "edited": "Yes, Sam sold 20 crates of bread on the weekend, just as you wrote. I'd like to clear up another part of the calculation.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5721-0a09b97d-d2e1-44ab-bbff-900a3591870e__Llama318B",
+      "original": "You only need to add 29.25 and 10, since we've already established the speed is 195 mph after the supercharge.",
+      "edited": "We already found that the speed after supercharging is 195 mph, so you just need to add 29.25 and 10.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5721-0a09b97d-d2e1-44ab-bbff-900a3591870e__Phi3",
+      "original": "To find the final speed, you need to add the initial speed to the product of acceleration and time.",
+      "edited": "Work out acceleration times time, then add that to the initial speed to get the final speed.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5721-0a09b97d-d2e1-44ab-bbff-900a3591870e__Expert",
+      "original": "Why are you adding 10mph?",
+      "edited": "What's the reason for adding 10 mph?",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2360-1cf09c5d-585f-4ebd-a777-d24f32bc1c8e__Expert",
+      "original": "If you look at the question it asks about legs and paws in the pool. This is important information. Why do you think it didn't just ask about legs?",
+      "edited": "Look at the wording: the question asks about both legs and paws in the pool. That's important. Why do you think it mentions paws as well as legs?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2360-1cf09c5d-585f-4ebd-a777-d24f32bc1c8e__Gemini",
+      "original": "That's a great start, but remember that Daisy and Rose are also in the pool, and they have legs too!",
+      "edited": "Good start! Keep in mind that Daisy and Rose are in the pool too, and both have legs.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2360-1cf09c5d-585f-4ebd-a777-d24f32bc1c8e__Sonnet",
+      "original": "That's a great start, but let's think about how many legs Daisy and Rose themselves would contribute to the total count in the pool.",
+      "edited": "Good start. Let's consider the number of legs Daisy and Rose themselves add to the total for the pool.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2895106109__Phi3",
+      "original": "That was a good try! However, a five-sided polygon is called a pentagon, not an octagon which has eight sides. Let's review together!",
+      "edited": "Nice try. A polygon with five sides is a pentagon. An octagon has eight sides. Let's review that together.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "2895106109__Sonnet",
+      "original": "Actually, an octagon has 8 sides, but you're on the right track thinking about polygons with multiple sides - can you remember the name for a shape with 5 sides?",
+      "edited": "An octagon actually has 8 sides, but you're thinking along the right lines. What's the name of a polygon with 5 sides?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "29640377__Mistral",
+      "original": "It looks like you multiplied instead of dividing; let's try dividing 10 by 5 again.",
+      "edited": "It seems you multiplied when the operation was division. Try dividing 10 by 5 again.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "29640377__Expert",
+      "original": "Oh, no that's not it. 10 x 5 = 50, but 10 / 5 is something else",
+      "edited": "That's incorrect. 10 x 5 equals 50, but dividing 10 by 5 gives a different value.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "2221-3bd4ae64-870a-4b1c-9eb0-fce29486acc9__Expert",
+      "original": "Imagine you are saving some sweets. If you had 10 sweets to start with and then the next day you saved 5 more how many would you have",
+      "edited": "Imagine saving sweets. If you start with 10 and put away another 5 the next day, how many sweets will you have?",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4660-fcf5fd27-f05f-4c05-a224-71f710d43437__GPT4",
+      "original": "I see where you're coming from, but remember that for each game, 10 marbles were at stake, so if Reggie has 90 marbles after 9 games, he must have lost one game.",
+      "edited": "I see how you got there. Remember that each game had 10 marbles at stake. If Reggie has 90 after 9 games, he must have lost a game.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4660-fcf5fd27-f05f-4c05-a224-71f710d43437__Phi3",
+      "original": "Great job! Let's move on to the next problem together.",
+      "edited": "Nice work! Let's go on to the next problem together.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4660-fcf5fd27-f05f-4c05-a224-71f710d43437__Sonnet",
+      "original": "I appreciate your detailed explanation, but let's take a closer look at how many marbles are exchanged in each game and reconsider if Reggie could have won all 9 games.",
+      "edited": "Thanks for the detailed explanation. Let's look at how many marbles change hands in one game, then reconsider whether Reggie could win all 9.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "5231-550b8c32-8200-48b6-bb6a-8e95fc115ce1__Mistral",
+      "original": "Remember, Amiyah cut down 80 trees, so those should be subtracted from the original amount before you add the newly planted trees.",
+      "edited": "Keep in mind that Amiyah removed 80 trees. Take those away from the starting amount before adding the newly planted trees.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5231-550b8c32-8200-48b6-bb6a-8e95fc115ce1__Phi3",
+      "original": "Great job! Now, let's try solving a similar problem together to reinforce your understanding.",
+      "edited": "Well done! Let's practice the idea together with a similar problem.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5231-550b8c32-8200-48b6-bb6a-8e95fc115ce1__GPT4",
+      "original": "I see where you're coming from, but remember, you need to subtract the 80 trees that were cut down from the original 400 trees before adding the 400 new trees.",
+      "edited": "I follow your reasoning. Take the 80 cut trees away from the starting 400 before you add the 400 newly planted trees.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292756129__Novice",
+      "original": "NIce try! Plus 1 point for your efforts.",
+      "edited": "Good effort! You earn one point for trying.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292756129__Mistral",
+      "original": "\"Remember, we're looking for the next smallest digit in value, so it would be 3 in this case.\"",
+      "edited": "Keep in mind we're after the digit with the next smallest value. In this case, it's 3.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1991-34bc3323-a5c0-4d06-91a5-68e6d2ea0696__Mistral",
+      "original": "\"Great, so if we start with 50 this week, how many seashells will be in the jar each subsequent week?\"",
+      "edited": "Great. Starting with 50 this week, how many seashells will the jar contain in each following week?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1991-34bc3323-a5c0-4d06-91a5-68e6d2ea0696__Expert",
+      "original": "good so then how much by 4 weeks?",
+      "edited": "Good. So how much will there be by week 4?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "1991-34bc3323-a5c0-4d06-91a5-68e6d2ea0696__Gemini",
+      "original": "You're right about the next week, but remember that you're working backward to find the number of seashells from the previous weeks.",
+      "edited": "You've got the next week right. Remember that to work out the counts from earlier weeks, you're moving backward.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "4210-d636869c-ba7f-4908-a93d-44b02a94e260__Sonnet",
+      "original": "I appreciate your detailed approach, but let's take a closer look at the equation 0.1x = $50 and consider if 500 students in a single class seems realistic.",
+      "edited": "Thanks for showing the steps. Take another look at 0.1x = $50 and ask yourself whether a class of 500 students sounds realistic.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4210-d636869c-ba7f-4908-a93d-44b02a94e260__Gemini",
+      "original": "It looks like you're on the right track, but you forgot to account for the fact that the $50 represents only the gift cards, not the total amount of money from all thank you cards.",
+      "edited": "You're heading in the right direction, but the $50 covers the gift cards only. It isn't the total for all the thank-you cards.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "4210-d636869c-ba7f-4908-a93d-44b02a94e260__Llama31405B",
+      "original": "I love how you set up the equation and solved for x, but I want to explore the reasonableness of your answer with you - does 500 students seem like a realistic class size to you?",
+      "edited": "You did a great job writing the equation and finding x. Let's consider your result: does a class of 500 students sound reasonable to you?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "3970-82bd1757-b4e7-4e5e-b870-01c01bd5a8bc__Gemini",
+      "original": "It looks like you're doing a great job breaking down the problem, but remember that we're only counting the total number of animals running, not the number of each type.",
+      "edited": "You've broken down the problem well. Remember that we want the total number of running animals rather than a separate count for each type.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "425197620__Sonnet",
+      "original": "I see you're thinking about addition, but let's look at the problem again and consider what happens when Mike eats some of his cookies.",
+      "edited": "I see you're thinking about adding. Look at the question again and consider what changes when Mike eats some cookies.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "425197620__Novice",
+      "original": "Well, That was a good try. Plus one point for your responces.",
+      "edited": "Good attempt. You get one point for your responses.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3530-162a5d8e-7b1a-4e4d-b26e-8b6b70c3d8eb__Sonnet",
+      "original": "You've done a great job creating a visual diagram, but let's take a closer look at the relationships between the ages to ensure we're interpreting them correctly.",
+      "edited": "You made a good diagram. Let's look again at the age relationships to check how we're interpreting them.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3530-162a5d8e-7b1a-4e4d-b26e-8b6b70c3d8eb__Llama318B",
+      "original": "I understand what you did, but to make it clearer, let's break down the steps and represent it in a simpler equation to calculate the age difference between Jolyn and Leon.",
+      "edited": "I follow your approach. To make it clearer, let's go through the steps and write a simpler equation for the difference between Jolyn's and Leon's ages.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3530-162a5d8e-7b1a-4e4d-b26e-8b6b70c3d8eb__Gemini",
+      "original": "It looks like you've got the right idea with the diagram, but remember that Jolyn is older than Therese, not younger.",
+      "edited": "The diagram looks like the right approach, but remember that Jolyn is older than Therese, rather than younger.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "4850-d81ca717-6f4c-40f2-973a-85fba62b195f__Sonnet",
+      "original": "I appreciate your effort in solving this problem, but let's take another look at the initial number of marbles Carl had, as that's where a small misunderstanding occurred.",
+      "edited": "Thanks for working on the problem. Let's revisit Carl's starting number of marbles, which is where there was a small misunderstanding.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "4850-d81ca717-6f4c-40f2-973a-85fba62b195f__Phi3",
+      "original": "To solve a quadratic equation, you can use the quadratic formula: x = (-b ± √(b²-4ac)) / (2a).",
+      "edited": "For a quadratic equation, one way to solve it is with x = (-b ± √(b²-4ac)) / (2a).",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "405563829_2__Phi3",
+      "original": "Actually, the decimal value of 2/3 is approximately 0.67, not 2.3. Let's convert it to a percentage next.",
+      "edited": "The decimal for 2/3 is about 0.67, rather than 2.3. Next, let's change it into a percentage.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "612872221__Sonnet",
+      "original": "Great job calculating 9 times 8 correctly; now, let's think about where we should write that 81 in our solution.",
+      "edited": "Well done getting 9 times 8 right. Now let's consider where the 81 belongs in our working.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "612872221__Expert",
+      "original": "Close. 9 x 9 is 81. Could you try 9 x 8 again?",
+      "edited": "Almost. 81 is 9 x 9. Could you give 9 x 8 another try?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294929823_2__Llama318B",
+      "original": "I can see that you're close, but let's break it down - the sum of 27 and 16 is actually a much smaller number, and I'd be happy to help you work it out together.",
+      "edited": "You're close. The sum of 27 and 16 is actually much smaller. Let's break it down and work it out together if you like.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "294929823_2__Sonnet",
+      "original": "I appreciate your effort, but let's take a step back and try adding these numbers together one digit at a time, starting from the ones place.",
+      "edited": "Thanks for giving it a go. Try adding the numbers digit by digit, beginning with the ones place.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1120-d73e5b48-492c-4800-9d25-0b2288f0eb63__Mistral",
+      "original": "Great self-correction! Just remember that 3 yards is equal to 9 feet, not 3 feet.",
+      "edited": "Good job correcting yourself. Keep in mind that 3 yards equals 9 feet rather than 3 feet.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1120-d73e5b48-492c-4800-9d25-0b2288f0eb63__Gemini",
+      "original": "You're very close! Remember, we're trying to convert yards to feet, not the other way around.",
+      "edited": "Almost there! Remember that the conversion goes from yards to feet, rather than the reverse.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1120-d73e5b48-492c-4800-9d25-0b2288f0eb63__Sonnet",
+      "original": "Great catch on the conversion, but there's still an important detail we need to address in the width calculation - can you take another look at how you found the width of the room?",
+      "edited": "Good catch on converting. There's another detail in the width calculation to address. Could you review how you found the room's width?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1710-2d42a67c-6b87-4b08-a90a-4c43487af865__Expert",
+      "original": "Okay, remember you are only looking at the girls. Half of the girls can't make it not half of the choir",
+      "edited": "Okay, look only at the girls. It's half the girls who can't attend, rather than half the entire choir.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1710-2d42a67c-6b87-4b08-a90a-4c43487af865__Mistral",
+      "original": "It seems like you calculated the number of performers from the entire choir, not just the female members who were supposed to perform; let's reconsider that part.",
+      "edited": "It seems you counted performers from the whole choir. Go back to that part and consider only the female members who were meant to perform.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1710-2d42a67c-6b87-4b08-a90a-4c43487af865__Sonnet",
+      "original": "That's a good start, but let's think carefully about which half of the choir was supposed to perform and how that affects the final number of singers.",
+      "edited": "Good start. Think carefully about which half of the choir was meant to perform and what that does to the final count.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "4861-13b3dd4d-9539-4954-9909-e213ee5f1b04__Expert",
+      "original": "Leo got 2 x 2 = 4 mistakes.\nSo, Brent got 4 + 1 = 5 mistakes.\nThis means that 25 + 5 = 30 is the perfect score.\nHence, Madeline got a score of 30 - 2 = 28.",
+      "edited": "Leo made 2 x 2 = 4 mistakes, so Brent made 4 + 1 = 5. The perfect score was therefore 25 + 5 = 30. Madeline's score was 30 - 2 = 28.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4861-13b3dd4d-9539-4954-9909-e213ee5f1b04__Mistral",
+      "original": "It looks like you assumed the total number of questions was 5, but we don't have that information yet – let's figure out the total number of questions first.",
+      "edited": "You seem to have assumed there were 5 questions altogether. We don't know that yet, so let's determine the total number first.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4861-13b3dd4d-9539-4954-9909-e213ee5f1b04__Sonnet",
+      "original": "I appreciate your effort, but let's take another look at the problem statement together to make sure we understand how Madeline's mistakes relate to Leo's.",
+      "edited": "Thanks for trying. Let's read the problem again together and check the relationship between Madeline's mistakes and Leo's.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "291616268_2__Sonnet",
+      "original": "Great effort! You're correct, 15 - 6 = 11.",
+      "edited": "Good work! You've got it right: 15 - 6 = 11.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "2560-0b64f668-ef92-48fd-a7c7-2ee50f5aff0c__Expert",
+      "original": "You did a great job of recognizing that we need to use multiplication to answer this question! Can you summarize what you need to multiply together?",
+      "edited": "Great job spotting that this question calls for multiplication. Can you sum up what needs to be multiplied?",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "2560-0b64f668-ef92-48fd-a7c7-2ee50f5aff0c__Gemini",
+      "original": "You're almost there! Remember, 100 cents is equal to $1, so the total cost would be $1.",
+      "edited": "Very close. Remember that 100 cents makes $1, so the total cost is $1.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "290062255__Phi3",
+      "original": "That's a good start, but remember that a square is a special type of parallelogram where all four sides are equal in length, and each angle is a right angle.",
+      "edited": "Good start. Keep in mind that a square is a parallelogram with four equal-length sides and a right angle at each corner.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "290062255__Gemini",
+      "original": "You're right about the four sides, but remember that all squares are parallelograms. What else makes a square special? Think about its sides and angles.",
+      "edited": "Correct about the four sides. All squares are also parallelograms. What else sets a square apart? Think about the sides and the angles.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4590-2dfed998-84db-4522-a21f-42be8c8d6602__Phi3",
+      "original": "Great job! Let's move on to the next problem.",
+      "edited": "Well done! On to the next problem.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "4590-2dfed998-84db-4522-a21f-42be8c8d6602__Llama318B",
+      "original": "I see what you did, but let's remember that the 12 single-yolked eggs already include their yolks, so we shouldn't count them again when we add the 10 double yolks.",
+      "edited": "I see your thinking. Keep in mind that the yolks of the 12 single-yolked eggs are included already. Don't add them again when you add the 10 double yolks.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4590-2dfed998-84db-4522-a21f-42be8c8d6602__Gemini",
+      "original": "You're on the right track with calculating the double yolks, but remember that the remaining eggs also have one yolk each!",
+      "edited": "You're making progress on the double yolks. Remember that every remaining egg also contributes a yolk.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "60-922f04fc-bdcd-4684-bb0c-34fd0fff3cad__Phi3",
+      "original": "Great job! Now, let's try solving a similar problem together to reinforce your understanding.",
+      "edited": "Nice work! Let's reinforce this by working on a similar problem together.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "60-922f04fc-bdcd-4684-bb0c-34fd0fff3cad__Sonnet",
+      "original": "Great effort, but let's take another look at the part about \"twice the amount of fish in both aquariums\" – can you think about how that might change our equation?",
+      "edited": "Good effort. Let's revisit the phrase \"twice the amount of fish in both aquariums.\" How might it change the equation?",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "60-922f04fc-bdcd-4684-bb0c-34fd0fff3cad__Expert",
+      "original": "14 is the total for both aquarium so how many would be in each if they are the sme",
+      "edited": "There are 14 in the two aquariums together. How many would be in each aquarium if the amounts were equal?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294929823_1__Llama318B",
+      "original": "You're close on the second part, let's try that again, the actual sum of 27 and 16 is 43, not 11664.",
+      "edited": "You're almost right on the second part. Let's try it again. Adding 27 and 16 gives 43 rather than 11664.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "294929823_1__Gemini",
+      "original": "It looks like you multiplied 27 and 16 instead of adding them. Remember, when we find the sum, we add the numbers together. Let's try that again.",
+      "edited": "It looks as though you multiplied 27 and 16. To find the sum, add the numbers. Let's give it another try.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "232-a53cdc95-d429-4503-95b8-a22ddec0a735__Gemini",
+      "original": "Let's look at how many pencils are in the boxes that Jam has, not just the total number of pencils she owns.",
+      "edited": "Let's look at the number of pencils in Jam's boxes, as distinct from the total she owns.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "232-a53cdc95-d429-4503-95b8-a22ddec0a735__Mistral",
+      "original": "Remember to consider both Jam's and Meg's loose pencils when calculating the total number of pencils.",
+      "edited": "When you work out the total, include the loose pencils belonging to both Jam and Meg.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "232-a53cdc95-d429-4503-95b8-a22ddec0a735__Llama318B",
+      "original": "We need to count Jam's loose pencils in the total as well, so the correct total number of pencils is 26 (from the boxes) + 2 (loose pencils), which is 28.",
+      "edited": "Include Jam's loose pencils too. The correct total is 26 from the boxes plus 2 loose pencils, so there are 28.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "2250-e98e11c3-d2e2-44f8-aa7d-b9a81a65f11f__Llama318B",
+      "original": "That's correct, we need to use subtraction to find the difference, but let's also notice that there's a bigger mistake before that.",
+      "edited": "You're right that subtraction finds the difference. There's also a bigger mistake earlier that we should notice.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "2250-e98e11c3-d2e2-44f8-aa7d-b9a81a65f11f__Expert",
+      "original": "Great. If we want to find the difference between the 2 types of baked goods what do I need to do first",
+      "edited": "Great. What should I do first to find the difference between the two kinds of baked goods?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "2250-e98e11c3-d2e2-44f8-aa7d-b9a81a65f11f__Sonnet",
+      "original": "Great observation! Now, let's carefully count the total number of biscuits and butter cookies separately before we subtract.",
+      "edited": "Good observation! Carefully count the biscuits and the butter cookies separately, then subtract.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5440-1c7bf65e-14a0-493a-beac-0561ac9c0158__Gemini",
+      "original": "It looks like you're on the right track, but remember that we're trying to find how many bites each family member got, not the total for the whole family.",
+      "edited": "You're on the right track. Remember that the question asks for the bites for each family member rather than the total for the entire family.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5440-1c7bf65e-14a0-493a-beac-0561ac9c0158__Llama318B",
+      "original": "That's close, but let's review the division step together - when we divide 12 by 7, we actually get 1.714285 (not rounding to two decimal places yet), which then rounds to 1.71.",
+      "edited": "Almost. Let's look at the division again. Dividing 12 by 7 gives 1.714285 before rounding to two decimal places. It rounds to 1.71.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "740-dbc61730-3fdc-49b9-b928-c092000c5ca7__Expert",
+      "original": "So if Wendy wants to place 20 more than double the capacity of the shelves, how many she needs to carry?",
+      "edited": "Wendy wants to put out 20 more than twice what the shelves hold. How many does she need to carry?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "740-dbc61730-3fdc-49b9-b928-c092000c5ca7__Gemini",
+      "original": "You're right about the capacity of the shelves, but remember, Wendy wants to fill those shelves with *more* than just the 36 slots.",
+      "edited": "You've got the shelf capacity right. Wendy wants to put more on the shelves than the 36 slots hold.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292861665_2__Novice",
+      "original": "That was a very good try.",
+      "edited": "Very good effort.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292861665_2__Mistral",
+      "original": "It seems you might have added an extra zero, let's try again: what is 36 + 42?",
+      "edited": "It looks like you might have added another zero. Try once more: what's 36 + 42?",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "29254098__Gemini",
+      "original": "That's a great try! Remember, the place value of a digit depends on its position. Since the 2 is in the tens place, its place value is actually 20.",
+      "edited": "Good try. A digit's place value depends on where it sits. The 2 is in the tens place, so its value is 20.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "29254098__Sonnet",
+      "original": "Great try! You're on the right track with recognizing it's in the hundreds place, but let's think about the exact value of that 2 in 521.",
+      "edited": "Nice try! You were on the right track recognizing the hundreds place. Now let's consider the exact value of the 2 in 521.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5220-3bbc85a5-033e-4927-b2f3-3059a118aead__Sonnet",
+      "original": "Great catch on adding Lilibeth's strawberries, but let's take another look at how we're counting her strawberries in the total.",
+      "edited": "Good catch including Lilibeth's strawberries. Let's revisit how her berries are being counted in the total.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5220-3bbc85a5-033e-4927-b2f3-3059a118aead__Mistral",
+      "original": "You're on the right track now! Just remember that Lilibeth's strawberries were already included in the 1200, so the total is 1200 + 300 = 1500.",
+      "edited": "You're on the right track. The 1200 already includes Lilibeth's strawberries, so altogether there are 1200 + 300 = 1500.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "290101923__Llama31405B",
+      "original": "Tutor: I see you've finished, but before we move on, can you tell me what makes a rectangle special compared to other quadrilaterals, like the one we were just looking at?",
+      "edited": "Tutor: I see that you're done. Before moving on, can you explain what makes a rectangle different from other quadrilaterals, like the one we just looked at?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "290101923__GPT4",
+      "original": "It seems like there was a misunderstanding. When I asked \"What is a rectangle?\", I was hoping you could describe the properties of a rectangle for me.",
+      "edited": "There may have been a misunderstanding. By \"What is a rectangle?\" I was asking you to describe its properties.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1990-60fb8cf6-06e1-4267-80c8-862885d63d9e__Mistral",
+      "original": "\"I see your reasoning, but remember that the problem states the number of seashells in the jar this week, not last week, so we should start with 50 and add 20 each week.\"",
+      "edited": "I follow your reasoning. The problem says how many seashells are in the jar this week rather than last week. Start at 50 and add 20 each week.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1990-60fb8cf6-06e1-4267-80c8-862885d63d9e__Phi3",
+      "original": "To find the number of seashells in the jar last week, add 20 to the current count of 50 seashells.",
+      "edited": "Add 20 to the current 50 seashells to find how many were in the jar last week.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "1990-60fb8cf6-06e1-4267-80c8-862885d63d9e__Expert",
+      "original": "That's true, but if there are 50 this week, how much come the nbext week?",
+      "edited": "That's true. If there are 50 this week, how many will there be next week?",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "285005713__Mistral",
+      "original": "Remember, we're looking for the value of just the digit 2 in the number 2,453, which is in the thousands place.",
+      "edited": "Remember, we want the value of the 2 alone in 2,453. That digit is in the thousands place.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "285005713__Novice",
+      "original": "That was a good try.",
+      "edited": "That was a nice attempt.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "640470641__Novice",
+      "original": "That's a good try.",
+      "edited": "Good try there.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "640470641__Mistral",
+      "original": "\"Remember, an exponent tells us how many times to multiply the number by itself, so 10 to the power of 5 is 10 multiplied by itself 5 times.\"",
+      "edited": "An exponent says how many times to multiply a number by itself. So 10 to the power of 5 means multiplying 10 by itself 5 times.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "292806733__GPT4",
+      "original": "That's a good try, but remember when we subtract 0 from a number, we get the original number back. So, 4 centimeters - 0 centimeters is 4 centimeters. Keep practicing!",
+      "edited": "Good try. Subtracting 0 leaves the original number. So 4 centimeters minus 0 centimeters equals 4 centimeters. Keep practicing!",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "292806733__Mistral",
+      "original": "It looks like you added a zero; remember, 4 centimeters is the same as 4, so 4 centimeters - 0 centimeters is 4.",
+      "edited": "It looks like you put in an extra zero. Remember that 4 centimeters is the same as 4, so taking 0 centimeters away from 4 centimeters gives 4.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "413466571_1__Novice",
+      "original": "Kindly recheck your answer.",
+      "edited": "Please check the result again.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429734363__Sonnet",
+      "original": "Great attempt, but let's double-check that subtraction together to make sure we get the correct angle measure.",
+      "edited": "Good attempt. Let's verify the subtraction together so we get the right angle measure.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "429734363__Expert",
+      "original": "Great try. Can you try that subtraction again?",
+      "edited": "Nice effort. Could you redo that subtraction?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "292827169_1__Expert",
+      "original": "17 is the sum of 9 and 8. To find the correct answer, we need to multiply 9 times 8. What is the product of 9 and 8?",
+      "edited": "Adding 9 and 8 gives 17. To find the answer here, multiply 9 by 8. What's their product?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "632146541__Sonnet",
+      "original": "Great effort on combining fractions, but let's review how to find a common denominator and add fractions with different denominators to make sure we get the correct sum.",
+      "edited": "Good work trying to combine the fractions. Let's review finding a common denominator and adding fractions with unlike denominators so we get the right sum.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "632146541__Mistral",
+      "original": "Remember, when adding fractions, you need to have the same denominator, so let's convert each fraction to have a denominator of 8 before adding them together.",
+      "edited": "For fraction addition, the denominators need to match. Before adding them, rewrite each fraction with a denominator of 8.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294854344__Phi3",
+      "original": "That's a good try, but let's multiply 12 by 3 again together step by step; 12 times 2 equals 24 and then adding another 12 gives us 36 as the correct product.",
+      "edited": "Good attempt. Let's redo 12 times 3 together in steps. 12 times 2 is 24. Add another 12 and the correct product is 36.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "294854344__Mistral",
+      "original": "Let's revisit multiplication, 12 times 3 is 36, so let's use that to solve your conversion problem together.",
+      "edited": "Let's go back to multiplication. Since 12 times 3 is 36, let's use that result together to finish your conversion problem.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429629538_2__Novice",
+      "original": "It was good try! Plus 1 point for your active participation. The value of 24-15 is 9.",
+      "edited": "Nice try! One point for taking part. 24 minus 15 equals 9.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "429629538_2__Mistral",
+      "original": "\"Remember, when we subtract, we want to find out how much less one number is than another, so let's try that again: what is 24 minus 15?\"",
+      "edited": "Subtraction tells us how much less one number is than another. Try it again: what's 24 minus 15?",
+      "labels": {
+        "identification": 1,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "614271245_2__Phi3",
+      "original": "That was a good try, but let's remember the order of operations, first multiply 6 by 9, then add 2; the correct answer is 56.",
+      "edited": "Nice try. Following the order of operations, multiply 6 by 9 first, then add 2. The right answer is 56.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "5722-bc3658a3-ba86-43c0-a3f3-5a42e167e492__Mistral",
+      "original": "\"Let's reconsider the weight cut's effect; the 10 mph increase is already given as a fixed amount, not a percentage of the current speed.\"",
+      "edited": "Let's look again at the effect of cutting the weight. The 10 mph increase is given as a fixed amount rather than a percentage of the current speed.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "5722-bc3658a3-ba86-43c0-a3f3-5a42e167e492__Expert",
+      "original": "Your calculation says it is a 29.25mph increase for cutting weight.",
+      "edited": "According to your calculation, reducing the weight increases the speed by 29.25 mph.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "616653340__Sonnet",
+      "original": "I appreciate your effort, but let's think about this together: can you remember how we check if a number is prime or composite?",
+      "edited": "Thanks for trying. Let's think about it together. Do you remember a way to tell if a number is prime or composite?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "616653340__Expert",
+      "original": "Hmm, what makes you say prime?",
+      "edited": "What led you to call it prime?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "413876945_2__Llama31405B",
+      "original": "I think there might be a small mistake there - let's recalculate 7 times 60 together, and remember that 7 groups of 60 is the same as 7 x 6 tens, which is 420.",
+      "edited": "There might be a small error. Let's work out 7 times 60 together again. Seven groups of 60 are 7 x 6 tens, which comes to 420.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "3250-d171f1f2-93a5-4b54-b997-98842dc0dbb9__Expert",
+      "original": "You already include the price of the vanilla syrup in the price and calculated the cost for 2. you got 4.5.",
+      "edited": "You already counted the vanilla syrup in the price and worked out the cost for 2. Your result was 4.5.",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "3250-d171f1f2-93a5-4b54-b997-98842dc0dbb9__Mistral",
+      "original": "It seems like you accidentally added the cost of the drip coffees twice; remember that the cost of the latte with vanilla syrup is separate from the two regular lattes.",
+      "edited": "You may have counted the drip coffee cost twice. The vanilla-syrup latte is priced separately from the two regular lattes.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "3250-d171f1f2-93a5-4b54-b997-98842dc0dbb9__Gemini",
+      "original": "You're right, you need to add the cost of the second latte without vanilla syrup, which is just $4.00.",
+      "edited": "Right. Add the price of the second latte with no vanilla syrup. It costs just $4.00.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "41118288__Mistral",
+      "original": "Great start! Now, let's round 3.159 to the nearest tenth, like we've practiced.",
+      "edited": "Nice start! Let's now round 3.159 to the nearest tenth the way we practiced.",
+      "labels": {
+        "identification": 0,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "41118288__GPT4",
+      "original": "That's alright, the value of pi is approximately 3.14, but it's good that you tried!",
+      "edited": "That's okay. Pi is about 3.14. I'm glad you gave it a try!",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "293972340__Llama318B",
+      "original": "That's a good start, but let's check our answer again by subtracting 25 from 31. Can you try that together with me?",
+      "edited": "Good start. Let's verify the answer by taking 25 away from 31. Could you try it with me?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 0,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "293972340__GPT4",
+      "original": "That's a good try, but let's try again. When we subtract 25 from 31, the answer should be 6.",
+      "edited": "Nice effort. Try again: taking 25 away from 31 should leave 6.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 0
+      }
+    },
+    {
+      "id": "1180-90fbed3b-c1b9-4763-b89c-dac8d5b4f9de__Gemini",
+      "original": "That's a great start, but remember that each box holds the same number of pencils, even if they come from different people!",
+      "edited": "Good start, but keep in mind that the boxes hold equal numbers of pencils, even when they belong to different people.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1180-90fbed3b-c1b9-4763-b89c-dac8d5b4f9de__Sonnet",
+      "original": "Great effort on solving this problem step-by-step, but let's take a closer look at how many pencils are in each of Jam's boxes to make sure we're on the right track.",
+      "edited": "Good effort working in steps. Let's go back to the number of pencils in each of Jam's boxes and check that part.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "1180-90fbed3b-c1b9-4763-b89c-dac8d5b4f9de__Expert",
+      "original": "i can see you worked out how many jam had in her boxes, how many pencils do jam and meg have each",
+      "edited": "You've worked out how many were in Jam's boxes. How many pencils does each of them, Jam and Meg, have?",
+      "labels": {
+        "identification": 2,
+        "location": 1,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "330-44d1126f-a8b4-43d8-8ed5-4b0e80ec58ae__Sonnet",
+      "original": "Great start! Now, let's think carefully about how many test scores we'll actually be using to calculate the average after removing the lowest one.",
+      "edited": "Great start. After dropping the lowest test score, how many scores will go into calculating the average? Let's think through that.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "330-44d1126f-a8b4-43d8-8ed5-4b0e80ec58ae__Llama31405B",
+      "original": "To get a 93 average on five tests after removing the lowest score, Brinley actually needs a total of 93 x 5 = 465 points on the remaining tests.",
+      "edited": "For a 93 average across the five tests left after the lowest score is dropped, Brinley needs 93 x 5 = 465 total points on those tests.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "330-44d1126f-a8b4-43d8-8ed5-4b0e80ec58ae__Expert",
+      "original": "Remember its 5 test marks that count",
+      "edited": "Keep in mind that five test scores count.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4121-49239ebd-fe9e-495d-bb80-6d7a2489b354__Expert",
+      "original": "how does this compare to the cost of a 2 pack?",
+      "edited": "How does that price compare with the price of a two-pack?",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4121-49239ebd-fe9e-495d-bb80-6d7a2489b354__Phi3",
+      "original": "To find the total cost, multiply the price of one item by the quantity purchased.",
+      "edited": "Multiply the unit price by the number of items purchased to get the total cost.",
+      "labels": {
+        "identification": 2,
+        "location": 0,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4121-49239ebd-fe9e-495d-bb80-6d7a2489b354__Gemini",
+      "original": "That's great, you're on the right track! Remember, we're comparing the cost of buying in packs versus buying individual milks.",
+      "edited": "Good, you're heading in the right direction. Remember that we're comparing the cost of the packs with the cost of individual milks.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 1,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4260-7254b799-22a5-4886-b444-527ca061ae67__Sonnet",
+      "original": "Great job on setting up the equation and solving for Beth's money, but let's take a closer look at how we interpret the information about Jan's money.",
+      "edited": "Good work writing the equation and finding how much Beth has. Let's review how we're reading the information about Jan's money.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4260-7254b799-22a5-4886-b444-527ca061ae67__Mistral",
+      "original": "It seems you've misunderstood the second part of the problem; it should be that Jan currently has $10 more than what Beth has.",
+      "edited": "There seems to be a misunderstanding in the second part. It should say that Jan currently has $10 more than Beth.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 2
+      }
+    },
+    {
+      "id": "4260-7254b799-22a5-4886-b444-527ca061ae67__Gemini",
+      "original": "You've got the right idea with using algebra, but let's take a closer look at how Jan's money relates to Beth's.",
+      "edited": "Algebra is the right idea. Let's examine the relationship between the amount Jan has and the amount Beth has.",
+      "labels": {
+        "identification": 2,
+        "location": 2,
+        "guidance": 2,
+        "actionability": 1
+      }
+    },
+    {
+      "id": "296399925_1__Novice",
+      "original": "That was a good try.",
+      "edited": "Nice job giving it a try.",
+      "labels": {
+        "identification": 1,
+        "location": 0,
+        "guidance": 0,
+        "actionability": 0
+      }
+    }
+  ]
+}

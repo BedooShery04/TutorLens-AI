@@ -1,0 +1,57 @@
+
+== tests/generation/test_member8_improvements.py ==
+ok   pick_examples picks distinct dialogue and student turn
+ok   answer_value_leak flagged on stated numeric result
+ok   normal hint is not flagged as answer_value_leak
+ok   operand_pairs extracts dialogue pairs
+ok   verify flags a new operand pair as restates_corrected_values
+ok   verify does not flag a hint with no new operand pair
+ok   'second step' is not mistaken for the time unit 'second'
+ok   verify soft flag is included in the penalty
+ok   v4 rule accepts a sum gain when no weak dim drops
+ok   stricter rule rejects a candidate with a weak dim below the floor
+ok   retry prompt mentions ungrounded numbers and answer leak
+ok   retry_instructions de-duplicates repeated reasons
+ok   early returns expose the same keys as the main path
+ok   adaptive retry runs a second round after hard rejection
+ok   retry prompt receives the round-1 rejection reason
+
+member8 improvements tests: ALL PASSED
+
+== tests/generation/test_pipeline.py ==
+pipeline tests: ALL PASSED
+
+== tests/generation/test_postprocess.py ==
+postprocess tests: ALL PASSED
+added tests: ALL PASSED
+
+== tests/generation/test_v3.py ==
+ok   weak-dim regression: A is not chosen, B (eligible) is
+ok   old behaviour reachable with max_weak_drop=1.0 (A chosen)
+ok   eligibility is checked before ranking
+ok   nobody eligible -> review flag
+ok   8 / 0 = 0 is rejected
+ok   -2 + 3 = 1 is accepted
+ok   -2 + 3 = 2 is rejected
+ok   1/2 + 1/2 = 1 is accepted
+ok   chain 5-2+3 = 6 accepted
+ok   chain 5 x 2 x 4 = 20 rejected
+ok   variable equation is not judged
+ok   unit not in dialogue (meters) is rejected
+ok   unit in dialogue is fine
+ok   dedupe keeps x+2 and x-2 apart
+ok   dedupe still removes punctuation-only repeats
+ok   more than 45 words -> too_long flag
+ok   short reply has no too_long flag
+ok   one missing rating + nothing weak -> review, not 'all Yes'
+ok   all four Yes -> untouched
+
+v3 tests: ALL PASSED
+
+== tests/generation/test_verify.py ==
+verify tests: ALL PASSED
+
+== tests/test_integration.py ==
+PASS: split isolation, Run A replay of 354 rows × 4 tasks, adapter contract, missing checkpoint handling
+Max saved-logit difference: 8.881784197001252e-16
+Scripts passed: 6/6; failed: []

@@ -1,0 +1,108 @@
+{
+  "version": "TutorLens-member2-runA-1.0",
+  "python": "3.13.18",
+  "sklearn": "1.8.0",
+  "numpy": "2.4.6",
+  "seed": 42,
+  "train_rows": 1716,
+  "validation_rows": 354,
+  "train_dialogues": 208,
+  "validation_dialogues": 43,
+  "train_label_counts": {
+    "identification": {
+      "0": 254,
+      "1": 120,
+      "2": 1342,
+      "missing": 0
+    },
+    "location": {
+      "0": 494,
+      "1": 159,
+      "2": 1063,
+      "missing": 0
+    },
+    "guidance": {
+      "0": 384,
+      "1": 340,
+      "2": 992,
+      "missing": 0
+    },
+    "actionability": {
+      "0": 541,
+      "1": 260,
+      "2": 915,
+      "missing": 0
+    }
+  },
+  "validation_label_counts": {
+    "identification": {
+      "0": 60,
+      "1": 25,
+      "2": 269,
+      "missing": 0
+    },
+    "location": {
+      "0": 113,
+      "1": 25,
+      "2": 216,
+      "missing": 0
+    },
+    "guidance": {
+      "0": 83,
+      "1": 78,
+      "2": 193,
+      "missing": 0
+    },
+    "actionability": {
+      "0": 128,
+      "1": 44,
+      "2": 182,
+      "missing": 0
+    }
+  },
+  "input_sha256": {
+    "train.jsonl": "f192b1a5d3a11b0ab7a8d4b045a1e4ed706cf262a1a5a7bb9574d198b2f6a77b",
+    "val.jsonl": "5202e761819b4779508048aa2e97f97d1f45a89628b40361bfbc30b3905af3a4",
+    "label_map.json": "ba713b35a9e4ac9daecf8561cd0509013c529e1d8260108cdde2050de2288837"
+  },
+  "feature_policy": "word/char min_df=2, max_features=50000, lowercase=False, sublinear_tf=True",
+  "style_features": [
+    "word_count",
+    "character_count",
+    "question_marks",
+    "exclamation_marks",
+    "sentence_end_marks",
+    "encouragement_count",
+    "questions_per_word",
+    "encouragement_per_word",
+    "mean_word_length"
+  ],
+  "grid_fits": 124,
+  "nonconverged_fits": 0,
+  "train_val_group_overlap": 0,
+  "train_val_exact_pair_overlap": 0,
+  "split_audit": {
+    "original_train_rows": 1734,
+    "original_train_dialogues": 210,
+    "original_shared_normalized_histories": 2,
+    "original_shared_normalized_history_reply_pairs": 1,
+    "excluded_train_rows": 18,
+    "excluded_train_dialogues": 2,
+    "excluded_train_groups": [
+      "292861665_2",
+      "429629538_2"
+    ],
+    "remaining_shared_normalized_histories": 0,
+    "remaining_shared_normalized_history_reply_pairs": 0,
+    "remaining_shared_normalized_reply_only_strings": 9,
+    "validation_rows_with_reply_seen_in_effective_train": 15,
+    "policy": "Quarantine whole train conversation groups matching validation history, preserve validation rows and source files. Reply-only repetitions across different conversations are retained."
+  },
+  "test_accessed": false,
+  "reload_matches_all_validation_probabilities": true,
+  "runtime_seconds": 169.066,
+  "single_reply_latency_ms_median": 4.011766500013891,
+  "single_reply_latency_ms_p95": 6.083352049984113,
+  "latency_note": "30 warm single-reply calls on this CPU, includes all four heads",
+  "model_size_bytes": 1975762
+}

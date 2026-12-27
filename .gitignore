@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.offload_cache/
+*.safetensors
+*.h5
+*.pt
+*.joblib
+**/test.jsonl
+**/external_test_unlabeled.jsonl
+**/manual_pairs_original.json
+**/review_KEY*
+private*/
+outputs/

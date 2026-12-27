@@ -1,0 +1,11 @@
+# Python 3.10+ ; tested on Kaggle (GPU T4) and CPU for the rule-based parts
+torch
+transformers>=4.48
+safetensors
+accelerate
+scikit-learn
+joblib
+numpy
+pandas
+# transformers==4.48.3 is what Member 4 trained with; newer versions also work (tokenizer shim in team_evaluator.py,
+# dtype/torch_dtype fallback in src/common.py)

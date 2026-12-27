@@ -1,0 +1,6 @@
+{
+  "accelerator": "L4",
+  "batch_size": 8,
+  "js_weight": 0.2,
+  "weight_decay": 0.01
+}

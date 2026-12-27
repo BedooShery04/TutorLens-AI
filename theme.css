@@ -1,0 +1,31 @@
+#MainMenu,footer,[data-testid=stToolbar]{visibility:hidden}
+.block-container{max-width:1250px;padding:2rem 3rem 4rem}
+[data-testid=stSidebar]{background:#fff;border-right:1px solid #dde6eb}
+[data-testid=stSidebarUserContent]{padding-top:1.4rem}
+[data-testid=stSidebar] [role=radiogroup] label{width:100%;padding:10px 13px;border-radius:12px;font-weight:600}
+[data-testid=stSidebar] [role=radiogroup] label:has(input:checked){background:#def5ee;color:#076758}
+[data-testid=stSidebar] [role=radiogroup] label>div:first-child{display:none}
+[data-testid=stVerticalBlockBorderWrapper], [data-testid=stMetric]{background:white;border-radius:18px;border:1px solid #dee7ed}
+[data-testid=stMetric]{padding:14px 17px}
+[data-testid=stMetricValue]{font-weight:650;letter-spacing:-1px}
+[data-testid=stBaseButton-primary], [data-testid=stBaseButton-secondary]{border-radius:10px;padding:.5rem 1.15rem;font-weight:600}
+textarea{background:#fff!important;line-height:1.65!important}
+h1,h2,h3{letter-spacing:-.04em}
+.brand{display:flex;align-items:center;gap:11px;font-weight:750;font-size:24px;letter-spacing:-1px;margin-bottom:22px}
+.mark{display:grid;place-items:center;background:#10334a;color:#62efbd;width:42px;height:42px;border-radius:14px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,#0d263c,#15465d 65%,#087967);padding:32px;border-radius:24px;color:white;margin-bottom:8px}
+.hero h1{color:white;font-size:clamp(27px,3vw,40px);padding:10px 0 6px;line-height:1.16}
+.hero p{color:#d2e8ea;margin:0;max-width:78%;font-size:15px}
+.hero svg{position:absolute;right:2%;top:-18px;width:215px;opacity:.85}
+.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:#8af0ca}
+.card{border:1px solid #dce4e9;border-radius:16px;background:white;padding:17px;margin-bottom:6px}
+.card b{display:block;font-size:20px;padding:9px 0}
+.track{background:#e9eef1;border-radius:8px;height:6px;margin:8px 0}
+.track div{height:100%;border-radius:8px}
+.small{font-size:13px;color:#557084}
+@media(max-width:850px){.hero svg{display:none}.hero p{max-width:100%}.block-container{padding:3rem 1rem}.hero{padding:20px}}
+header[data-testid="stHeader"]{background:transparent;pointer-events:none}
+header[data-testid="stHeader"] button{pointer-events:auto}
+.hero h1{margin:0!important;padding:12px 0!important}
+.orb{position:absolute;right:3%;top:50%;transform:translateY(-50%);width:205px}
+@media(max-width:850px){.orb{display:none}}
